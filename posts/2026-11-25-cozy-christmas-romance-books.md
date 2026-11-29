@@ -66,7 +66,7 @@ Olivia comes home to Atlanta for the holidays and runs straight into Aaron Marin
 {{book title="The Bright Side of Christmas" author="Morgan Elizabeth" link="https://link.amazon/B0h1UKc9u" cover="" tropes="grumpy sunshine, feuding neighbors, small town" series="Holly Ridge, book 1" heat="Steamy"}}
 Wren runs the decorating committee in Holly Ridge, and songwriter Adam moved to town for peace and quiet. When he announces that he will not decorate his house, he breaks a sixty year tradition and starts a full decor war with the neighbor next door. If you love a Christmas-hating hero, this one is for you.
 
-![A table set with mugs of cocoa, candy canes, a Kindle and open romance paperbacks beside a twinkling Christmas tree and a burgundy knit throw](/images/cozy-christmas-romance-books-3.jpg)
+![A table set with mugs of cocoa, candy canes, a Kindle showing a romance cover and two romance paperbacks beside a twinkling Christmas tree and a burgundy knit throw](/images/cozy-christmas-romance-books-3.jpg)
 
 ## Which Christmas romance should you read first?
 
