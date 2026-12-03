@@ -71,13 +71,22 @@
     },
     {
       "id": "peppermint-cocoa-magnet",
-      "title": "Peppermint Cocoa Mug Magnet",
-      "blurb": "A little cocoa mug magnet with a candy cane, straight from the café counter.",
+      "title": "Peppermint Cocoa Café Magnet",
+      "blurb": "A fridge magnet from Hollyfield: the snowy café cut to shape, or the square Hollyfield Christmas Market design.",
       "kind": "printify",
       "price": "",
       "shipping": "",
       "image": "",
-      "status": "soon"
+      "status": "soon",
+      "options": [
+        {
+          "name": "Design",
+          "values": [
+            "Café cut-out",
+            "Square Hollyfield"
+          ]
+        }
+      ]
     }
   ]
 }
