@@ -13,9 +13,9 @@
       "status": "soon"
     },
     {
-      "id": "merch-1",
-      "title": "New bookish merch",
-      "blurb": "Something cozy for readers is on its way.",
+      "id": "peppermint-cocoa-cafe-mug",
+      "title": "The Peppermint Cocoa Café Mug",
+      "blurb": "An 11 oz mug from the little pink café in Hollyfield, Vermont. Made for peppermint hot cocoa and a good book.",
       "kind": "printify",
       "price": "",
       "shipping": "",
@@ -23,9 +23,9 @@
       "status": "soon"
     },
     {
-      "id": "merch-2",
-      "title": "New bookish merch",
-      "blurb": "Something cozy for readers is on its way.",
+      "id": "peppermint-cocoa-cafe-pillow",
+      "title": "Peppermint Cocoa Café Shaped Pillow",
+      "blurb": "The snowy café storefront as a cozy shaped pillow for your reading nook.",
       "kind": "printify",
       "price": "",
       "shipping": "",
@@ -33,9 +33,46 @@
       "status": "soon"
     },
     {
-      "id": "merch-3",
-      "title": "New bookish merch",
-      "blurb": "Something cozy for readers is on its way.",
+      "id": "hollyfield-puzzle",
+      "title": "Hollyfield Town Square Puzzle",
+      "blurb": "A 500-piece puzzle of snowy Hollyfield: the gazebo, the church steeple and the café, all lit up for Christmas.",
+      "kind": "printify",
+      "price": "",
+      "shipping": "",
+      "image": "",
+      "status": "soon"
+    },
+    {
+      "id": "hollyfield-sweatshirt",
+      "title": "Hollyfield, Vermont Crewneck Sweatshirt",
+      "blurb": "A soft crewneck for cozy reading days, from the town where everyone knows your business.",
+      "kind": "printify",
+      "price": "",
+      "shipping": "",
+      "image": "",
+      "status": "soon",
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL"
+          ],
+          "extra": {
+            "2XL": 3,
+            "3XL": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "peppermint-cocoa-magnet",
+      "title": "Peppermint Cocoa Mug Magnet",
+      "blurb": "A little cocoa mug magnet with a candy cane, straight from the café counter.",
       "kind": "printify",
       "price": "",
       "shipping": "",

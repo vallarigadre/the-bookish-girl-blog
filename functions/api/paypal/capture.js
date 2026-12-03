@@ -28,7 +28,7 @@ export async function onRequestGet({ request, env }) {
   if (!env.ADMIN_KEY || request.headers.get("x-key") !== env.ADMIN_KEY) return new Response("Not found", { status: 404 });
   await ensure(env.DB);
   const { results } = await env.DB.prepare(`SELECT * FROM orders ORDER BY created DESC`).all();
-  const cols = ["id", "product", "qty", "amount", "currency", "status", "email", "name", "ship", "created", "captured"];
+  const cols = ["id", "product", "options", "qty", "amount", "currency", "status", "email", "name", "ship", "created", "captured"];
   const csv = [cols.join(","), ...results.map((r) => cols.map((c) => `"${String(r[c] ?? "").replace(/"/g, '""')}"`).join(","))].join("\n");
   return new Response(csv, { headers: { "Content-Type": "text/csv" } });
 }
