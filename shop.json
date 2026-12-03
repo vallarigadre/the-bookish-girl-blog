@@ -97,6 +97,25 @@
       "shipping": "",
       "image": "",
       "status": "soon"
+    },
+    {
+      "id": "hollyfield-cap",
+      "title": "Embroidered Dad Cap",
+      "blurb": "A white embroidered dad cap. Choose Hollyfield, Vermont or Small Town Romance Reading Era.",
+      "kind": "printify",
+      "price": "",
+      "shipping": "",
+      "image": "",
+      "status": "soon",
+      "options": [
+        {
+          "name": "Design",
+          "values": [
+            "Hollyfield, Vermont",
+            "Small town romance"
+          ]
+        }
+      ]
     }
   ]
 }
