@@ -23,14 +23,23 @@
       "status": "soon"
     },
     {
-      "id": "peppermint-cocoa-cafe-pillow",
-      "title": "Peppermint Cocoa Café Shaped Pillow",
-      "blurb": "The snowy café storefront as a cozy shaped pillow for your reading nook.",
+      "id": "peppermint-cocoa-cafe-glass",
+      "title": "Peppermint Cocoa Café Glass Can",
+      "blurb": "A 16 oz glass can with bamboo lid and straw, printed with the snowy café. Made for iced coffee or cocoa.",
       "kind": "printify",
       "price": "",
       "shipping": "",
       "image": "",
-      "status": "soon"
+      "status": "soon",
+      "options": [
+        {
+          "name": "Design",
+          "values": [
+            "Café",
+            "Hollyfield pattern"
+          ]
+        }
+      ]
     },
     {
       "id": "hollyfield-puzzle",
