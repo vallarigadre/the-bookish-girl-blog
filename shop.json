@@ -87,6 +87,16 @@
           ]
         }
       ]
+    },
+    {
+      "id": "peppermint-cocoa-trinket-dish",
+      "title": "Peppermint Cocoa Café Trinket Dish",
+      "blurb": "A round ceramic dish with a peppermint cocoa mug, candy canes and holly. For rings, bookmarks and little treasures.",
+      "kind": "printify",
+      "price": "",
+      "shipping": "",
+      "image": "",
+      "status": "soon"
     }
   ]
 }
