@@ -30,16 +30,7 @@
       "price": "",
       "shipping": "",
       "image": "",
-      "status": "soon",
-      "options": [
-        {
-          "name": "Design",
-          "values": [
-            "Café",
-            "Hollyfield pattern"
-          ]
-        }
-      ]
+      "status": "soon"
     },
     {
       "id": "hollyfield-puzzle",
