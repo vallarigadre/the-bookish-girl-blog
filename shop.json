@@ -10,7 +10,8 @@
       "url": "",
       "price": "",
       "image": "",
-      "status": "soon"
+      "status": "soon",
+      "category": "digital"
     },
     {
       "id": "peppermint-cocoa-cafe-mug",
@@ -19,8 +20,46 @@
       "kind": "printify",
       "price": "17.99",
       "shipping": "7.29",
-      "image": "https://images.printify.com/mockup/6b128fb5189d5352cc0e642e/71304/12374/11oz-accent-mug.jpg?camera_label=context&s=1200",
-      "status": "live"
+      "image": "/images/shop/lifestyle-mug.jpg",
+      "status": "live",
+      "category": "drinkware",
+      "collections": [
+        "peppermint-cocoa-cafe"
+      ],
+      "badge": "New",
+      "images": [
+        {
+          "src": "/images/shop/lifestyle-mug.jpg",
+          "alt": "The Peppermint Cocoa Café Mug styled in a cozy Christmas scene"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b128fb5189d5352cc0e642e/71304/12362/11oz-accent-mug.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Mug"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b128fb5189d5352cc0e642e/71304/12366/11oz-accent-mug.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Mug"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b128fb5189d5352cc0e642e/71304/12370/11oz-accent-mug.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Mug"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b128fb5189d5352cc0e642e/71304/12374/11oz-accent-mug.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Mug"
+        }
+      ],
+      "details": [
+        "11 oz white ceramic mug with a pink rim, handle and interior",
+        "Full colour café print, wraps around the front",
+        "Dishwasher and microwave safe",
+        "Printed and shipped from the US"
+      ],
+      "care": [
+        "Dishwasher safe on the top rack",
+        "Microwave safe",
+        "Avoid scouring pads to keep the print bright"
+      ]
     },
     {
       "id": "peppermint-cocoa-cafe-glass",
@@ -29,8 +68,54 @@
       "kind": "printify",
       "price": "26.99",
       "shipping": "7.29",
-      "image": "https://images.printify.com/mockup/6b1292fb6ea8b3de3d0f4bb3/105129/101837/sipper-glass-16oz.jpg?camera_label=front&s=1200",
-      "status": "live"
+      "image": "/images/shop/lifestyle-glass.jpg",
+      "status": "live",
+      "category": "drinkware",
+      "collections": [
+        "peppermint-cocoa-cafe"
+      ],
+      "badge": "New",
+      "images": [
+        {
+          "src": "/images/shop/lifestyle-glass.jpg",
+          "alt": "The Peppermint Cocoa Café Glass Can styled in a cozy Christmas scene"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b1292fb6ea8b3de3d0f4bb3/105129/101837/sipper-glass-16oz.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Glass Can"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b1292fb6ea8b3de3d0f4bb3/105129/102000/sipper-glass-16oz.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Glass Can"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b1292fb6ea8b3de3d0f4bb3/105129/101999/sipper-glass-16oz.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Glass Can"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b1292fb6ea8b3de3d0f4bb3/105129/101993/sipper-glass-16oz.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Glass Can"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b1292fb6ea8b3de3d0f4bb3/105129/102038/sipper-glass-16oz.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Glass Can"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b1292fb6ea8b3de3d0f4bb3/105129/102037/sipper-glass-16oz.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Glass Can"
+        }
+      ],
+      "details": [
+        "16 oz clear glass can",
+        "Bamboo lid and glass straw included",
+        "UV printed café badge",
+        "Printed and shipped from the US"
+      ],
+      "care": [
+        "Hand wash recommended",
+        "Not for hot liquids above 60°C",
+        "Do not microwave the bamboo lid"
+      ]
     },
     {
       "id": "hollyfield-puzzle",
@@ -39,8 +124,36 @@
       "kind": "printify",
       "price": "42.99",
       "shipping": "9.99",
-      "image": "https://images.printify.com/mockup/6b129294189d5352cc0e7b49/72543/15832/jigsaw-puzzle-with-tin.jpg?camera_label=context-1&s=1200",
-      "status": "live"
+      "image": "/images/shop/lifestyle-puzzle.jpg",
+      "status": "live",
+      "category": "puzzles",
+      "collections": [
+        "peppermint-cocoa-cafe"
+      ],
+      "images": [
+        {
+          "src": "/images/shop/lifestyle-puzzle.jpg",
+          "alt": "Hollyfield Christmas Village Puzzle styled in a cozy Christmas scene"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b129294189d5352cc0e7b49/72543/15830/jigsaw-puzzle-with-tin.jpg?s=1200",
+          "alt": "Hollyfield Christmas Village Puzzle"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b129294189d5352cc0e7b49/72543/15832/jigsaw-puzzle-with-tin.jpg?s=1200",
+          "alt": "Hollyfield Christmas Village Puzzle"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b129294189d5352cc0e7b49/72543/15835/jigsaw-puzzle-with-tin.jpg?s=1200",
+          "alt": "Hollyfield Christmas Village Puzzle"
+        }
+      ],
+      "details": [
+        "500 pieces",
+        "Finished size about 21 x 15.5 in",
+        "Comes in a keepsake tin",
+        "Illustrated Hollyfield Christmas village"
+      ]
     },
     {
       "id": "hollyfield-sweatshirt",
@@ -49,7 +162,7 @@
       "kind": "printify",
       "price": "34.99",
       "shipping": "8.79",
-      "image": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/128102/unisex-heavy-blend-crewneck-sweatshirt.jpg?camera_label=lifestyle-2&s=1200",
+      "image": "/images/shop/lifestyle-sweatshirt.jpg",
       "status": "live",
       "options": [
         {
@@ -75,6 +188,52 @@
             "3XL": 5
           }
         }
+      ],
+      "category": "apparel",
+      "collections": [
+        "peppermint-cocoa-cafe"
+      ],
+      "badge": "Bestseller",
+      "images": [
+        {
+          "src": "/images/shop/lifestyle-sweatshirt.jpg",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt styled in a cozy Christmas scene"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/98502/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/100648/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/128101/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/128102/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/128103/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/98503/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+        }
+      ],
+      "details": [
+        "Gildan 18000 heavy blend crewneck",
+        "50% cotton, 50% polyester",
+        "Classic unisex fit, sizes S to 3XL",
+        "Hollyfield, Vermont Christmas Market print"
+      ],
+      "care": [
+        "Machine wash cold, inside out",
+        "Tumble dry low",
+        "Do not iron on the print"
       ]
     },
     {
@@ -84,11 +243,116 @@
       "kind": "printify",
       "price": "11.99",
       "shipping": "5.29",
-      "image": "https://images.printify.com/mockup/6b129335189d5352cc0e7c2b/109684/112563/custom-shape-magnets.jpg?camera_label=front&s=1200",
-      "status": "live"
+      "image": "/images/shop/lifestyle-magnet.jpg",
+      "status": "live",
+      "category": "gifts",
+      "collections": [
+        "peppermint-cocoa-cafe"
+      ],
+      "images": [
+        {
+          "src": "/images/shop/lifestyle-magnet.jpg",
+          "alt": "The Peppermint Cocoa Café Fridge Magnet styled in a cozy Christmas scene"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b129335189d5352cc0e7c2b/109684/112563/custom-shape-magnets.jpg?s=1200",
+          "alt": "The Peppermint Cocoa Café Fridge Magnet"
+        }
+      ],
+      "details": [
+        "Die-cut to the shape of the café",
+        "About 2 x 3.5 in",
+        "Strong flexible magnet backing",
+        "Glossy finish"
+      ]
     }
   ],
   "cover": "/images/shop/peppermint-cocoa-cafe-collection.jpg",
   "coverAlt": "The Peppermint Cocoa Café collection: café mug, glass can, Hollyfield sweatshirt, Hollyfield puzzle and café magnet on a snowy café table",
-  "coverCaption": "The Peppermint Cocoa Café collection, inspired by the small-town Christmas romance by Lily Rosen."
+  "coverCaption": "The Peppermint Cocoa Café collection, inspired by the small-town Christmas romance by Lily Rosen.",
+  "categories": [
+    {
+      "id": "drinkware",
+      "name": "Drinkware",
+      "description": "Mugs and glass cans for slow mornings with a good book."
+    },
+    {
+      "id": "apparel",
+      "name": "Apparel",
+      "description": "Cozy sweatshirts for reading season."
+    },
+    {
+      "id": "puzzles",
+      "name": "Puzzles",
+      "description": "Jigsaw puzzles for quiet evenings in."
+    },
+    {
+      "id": "gifts",
+      "name": "Magnets and gifts",
+      "description": "Little bookish gifts and stocking stuffers."
+    },
+    {
+      "id": "digital",
+      "name": "Digital",
+      "description": "Printables and trackers for readers."
+    }
+  ],
+  "collections": [
+    {
+      "id": "peppermint-cocoa-cafe",
+      "name": "The Peppermint Cocoa Café",
+      "description": "Merch inspired by The Peppermint Cocoa Café, the small-town Christmas romance by Lily Rosen."
+    }
+  ],
+  "announcements": [
+    "Made to order and shipped across the US",
+    "The Peppermint Cocoa Café is out December 8. Pre-order on Kindle",
+    "Order by December 10 for the best chance of Christmas delivery"
+  ],
+  "banners": [
+    {
+      "image": "/images/shop/peppermint-cocoa-cafe-collection.jpg",
+      "kicker": "New collection",
+      "title": "The Peppermint Cocoa Café",
+      "text": "Cozy merch from the Hollyfield Christmas romance.",
+      "button": "Shop the collection",
+      "link": "/shop/peppermint-cocoa-cafe/"
+    },
+    {
+      "image": "/images/shop/lifestyle-mug.jpg",
+      "kicker": "Drinkware",
+      "title": "Cocoa and a chapter",
+      "text": "The café mug, made for slow winter mornings.",
+      "button": "Shop drinkware",
+      "link": "/shop/drinkware/",
+      "position": "center 40%"
+    },
+    {
+      "image": "/images/shop/lifestyle-glass.jpg",
+      "kicker": "New",
+      "title": "The café glass can",
+      "text": "With a bamboo lid and glass straw.",
+      "button": "Shop now",
+      "link": "/shop/peppermint-cocoa-cafe-glass/",
+      "position": "center 45%"
+    },
+    {
+      "image": "/images/shop/lifestyle-sweatshirt.jpg",
+      "kicker": "Apparel",
+      "title": "Reading season sweatshirt",
+      "text": "Hollyfield, Vermont Christmas Market crewneck.",
+      "button": "Shop now",
+      "link": "/shop/hollyfield-sweatshirt/",
+      "position": "center 40%"
+    },
+    {
+      "image": "/images/shop/lifestyle-puzzle.jpg",
+      "kicker": "Puzzles",
+      "title": "Piece together Hollyfield",
+      "text": "A 500 piece Christmas village puzzle in a tin.",
+      "button": "Shop now",
+      "link": "/shop/hollyfield-puzzle/",
+      "position": "center 40%"
+    }
+  ]
 }

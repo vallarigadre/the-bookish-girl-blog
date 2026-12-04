@@ -289,7 +289,7 @@ const shopLive = (p) => p.status === "live" && (p.kind === "beacons" ? !!p.url :
 const shopOpen = !!(shop && shop.products.some(shopLive));
 function shopHref(p) {
   if (!shopLive(p)) return "";
-  return p.kind === "beacons" ? p.url : `/checkout/?p=${encodeURIComponent(p.id)}`;
+  return p.kind === "beacons" ? p.url : `/shop/${encodeURIComponent(p.id)}/`;
 }
 function shopCard(p) {
   const href = shopHref(p);
@@ -834,6 +834,7 @@ archivePage(posts);
 postPages(posts, drafts);
 staticPages(pages);
 shopPage();
+require("./shop-pages.js")({ shop, layout, write, esc, newsletter });
 feeds(posts, pages);
 
 buildPreview();
