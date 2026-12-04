@@ -15,43 +15,51 @@
     {
       "id": "peppermint-cocoa-cafe-mug",
       "title": "The Peppermint Cocoa Café Mug",
-      "blurb": "An 11 oz mug from the little pink café in Hollyfield, Vermont. Made for peppermint hot cocoa and a good book.",
+      "blurb": "An 11 oz accent mug with the snowy pink storefront of the café in Hollyfield, Vermont. Made for peppermint hot cocoa and a good book.",
       "kind": "printify",
-      "price": "",
-      "shipping": "",
-      "image": "",
-      "status": "soon"
+      "price": "17.99",
+      "shipping": "7.29",
+      "image": "https://images.printify.com/mockup/6b128fb5189d5352cc0e642e/71304/12374/11oz-accent-mug.jpg?camera_label=context&s=1200",
+      "status": "live"
     },
     {
       "id": "peppermint-cocoa-cafe-glass",
-      "title": "Peppermint Cocoa Café Glass Can",
-      "blurb": "A 16 oz glass can with bamboo lid and straw, printed with the snowy café. Made for iced coffee or cocoa.",
+      "title": "The Peppermint Cocoa Café Glass Can",
+      "blurb": "A 16 oz glass can with bamboo lid and glass straw, printed with the snowy café badge. Made for iced coffee or cocoa.",
       "kind": "printify",
-      "price": "",
-      "shipping": "",
-      "image": "",
-      "status": "soon"
+      "price": "26.99",
+      "shipping": "7.29",
+      "image": "https://images.printify.com/mockup/6b1292fb6ea8b3de3d0f4bb3/105129/101837/sipper-glass-16oz.jpg?camera_label=front&s=1200",
+      "status": "live"
     },
     {
       "id": "hollyfield-puzzle",
-      "title": "Hollyfield Town Square Puzzle",
-      "blurb": "A 500-piece puzzle of snowy Hollyfield: the gazebo, the church steeple and the café, all lit up for Christmas.",
+      "title": "Hollyfield Christmas Village Puzzle",
+      "blurb": "A 500 piece puzzle of snowy Hollyfield: the pink café, the Christmas market, the glowing gazebo and skaters on the pond. Comes in a keepsake tin.",
       "kind": "printify",
-      "price": "",
-      "shipping": "",
-      "image": "",
-      "status": "soon"
+      "price": "42.99",
+      "shipping": "9.99",
+      "image": "https://images.printify.com/mockup/6b129294189d5352cc0e7b49/72543/15832/jigsaw-puzzle-with-tin.jpg?camera_label=context-1&s=1200",
+      "status": "live"
     },
     {
       "id": "hollyfield-sweatshirt",
-      "title": "Hollyfield, Vermont Crewneck Sweatshirt",
-      "blurb": "A soft crewneck for cozy reading days, from the town where everyone knows your business.",
+      "title": "Hollyfield, Vermont Christmas Market Sweatshirt",
+      "blurb": "A cozy crewneck with the snowy café under a big Hollyfield arch. For reading days, cocoa runs and Christmas markets.",
       "kind": "printify",
-      "price": "",
-      "shipping": "",
-      "image": "",
-      "status": "soon",
+      "price": "34.99",
+      "shipping": "8.79",
+      "image": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/128102/unisex-heavy-blend-crewneck-sweatshirt.jpg?camera_label=lifestyle-2&s=1200",
+      "status": "live",
       "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Ash",
+            "Sand",
+            "Light Pink"
+          ]
+        },
         {
           "name": "Size",
           "values": [
@@ -71,51 +79,13 @@
     },
     {
       "id": "peppermint-cocoa-magnet",
-      "title": "Peppermint Cocoa Café Magnet",
-      "blurb": "A fridge magnet from Hollyfield: the snowy café cut to shape, or the square Hollyfield Christmas Market design.",
+      "title": "The Peppermint Cocoa Café Fridge Magnet",
+      "blurb": "A die-cut magnet shaped like the snowy pink café from Hollyfield. A sweet stocking stuffer for book lovers.",
       "kind": "printify",
-      "price": "",
-      "shipping": "",
-      "image": "",
-      "status": "soon",
-      "options": [
-        {
-          "name": "Design",
-          "values": [
-            "Café cut-out",
-            "Square Hollyfield"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "peppermint-cocoa-trinket-dish",
-      "title": "Hollyfield Heart Trinket Dish",
-      "blurb": "A heart-shaped ceramic dish with the Hollyfield Christmas Market café. For rings, bookmarks and little treasures.",
-      "kind": "printify",
-      "price": "",
-      "shipping": "",
-      "image": "",
-      "status": "soon"
-    },
-    {
-      "id": "hollyfield-cap",
-      "title": "Embroidered Dad Cap",
-      "blurb": "A white embroidered dad cap. Choose Hollyfield, Vermont in navy or Small Town Romance Club in dusty rose.",
-      "kind": "printify",
-      "price": "",
-      "shipping": "",
-      "image": "",
-      "status": "soon",
-      "options": [
-        {
-          "name": "Design",
-          "values": [
-            "Hollyfield, Vermont",
-            "Small Town Romance Club"
-          ]
-        }
-      ]
+      "price": "11.99",
+      "shipping": "5.29",
+      "image": "https://images.printify.com/mockup/6b129335189d5352cc0e7c2b/109684/112563/custom-shape-magnets.jpg?camera_label=front&s=1200",
+      "status": "live"
     }
   ]
 }

@@ -19,7 +19,7 @@ export async function onRequestPost({ request, env }) {
     }
     const label = Object.entries(picked).map(([k, v]) => k + ": " + v).join(", ");
     const name = (p.title + (label ? " (" + label + ")" : "")).slice(0, 120);
-    const unit = Number(p.price) + extra, ship = Number(p.shipping || 0);
+    const unit = Number(p.price) + extra, ship = Number(p.shipping || 0) * q; // shipping is charged per item
     const items = (unit * q).toFixed(2), total = (unit * q + ship).toFixed(2);
     const r = await fetch(base(env) + "/v2/checkout/orders", {
       method: "POST",

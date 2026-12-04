@@ -719,7 +719,7 @@ function shopPage() {
     var shop=res[0],cfg=res[1],p=shop.products.filter(function(x){return x.id===id})[0];
     if(!p||!p.live){box.innerHTML='<p>This item isn’t available yet. <a href="/shop/">Back to the shop</a></p>';return}
     if(!cfg.clientId){box.innerHTML='<p>Checkout opens soon. <a href="/shop/">Back to the shop</a></p>';return}
-    box.innerHTML='<div class="checkout__item">'+(p.image?'<img src="'+p.image+'" alt="">':'')+'<div><h2>'+p.title+'</h2><p>'+p.blurb+'</p><p class="checkout__price">'+money(p.price)+(Number(p.shipping)>0?' + '+money(p.shipping)+' shipping':' with free US shipping')+'</p>'+opts(p)+'<label>Quantity <select id="qty"><option>1</option><option>2</option><option>3</option><option>4</option></select></label></div></div><div id="pp"></div><p id="co-msg" class="checkout__msg" role="status"></p>';
+    box.innerHTML='<div class="checkout__item">'+(p.image?'<img src="'+p.image+'" alt="">':'')+'<div><h2>'+p.title+'</h2><p>'+p.blurb+'</p><p class="checkout__price">'+money(p.price)+(Number(p.shipping)>0?' + '+money(p.shipping)+' US shipping per item':' with free US shipping')+'</p>'+opts(p)+'<label>Quantity <select id="qty"><option>1</option><option>2</option><option>3</option><option>4</option></select></label></div></div><div id="pp"></div><p id="co-msg" class="checkout__msg" role="status"></p>';
     var s=document.createElement("script");
     s.src="https://www.paypal.com/sdk/js?client-id="+encodeURIComponent(cfg.clientId)+"&currency="+(shop.currency||"USD")+"&intent=capture";
     s.onload=function(){
