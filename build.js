@@ -505,18 +505,22 @@ function homePage(posts) {
   <div class="hero__media"><div class="hero__frame">${heroImg}</div></div>
 </section>`;
 
-  // 1b. Featured book (Lily Rosen)
-  const bookFeature = !img("peppermint-cocoa-cafe-cover.jpg") ? "" : `<section class="bookfeat wrap" aria-labelledby="bookfeat-h">
-  <a class="bookfeat__card" href="/peppermint-cocoa-cafe/">
-    <span class="bookfeat__img"><img src="/images/peppermint-cocoa-cafe-cover.jpg" alt="The Peppermint Cocoa Café by Lily Rosen book cover" loading="lazy" width="400" height="640"></span>
+  // 1b. Our very own indie author books (site.config.json "ownBooks")
+  const ownBooks = (site.ownBooks || []).filter((bk) => img(bk.cover));
+  const bookCard = (bk) => `<a class="bookfeat__card" href="${esc(bk.page)}">
+    <span class="bookfeat__img"><img src="/images/${esc(bk.cover)}" alt="${esc(bk.title)} by ${esc(bk.author)} book cover" loading="lazy" width="400" height="640"></span>
     <span class="bookfeat__text">
-      <span class="kicker">New Christmas romance &middot; out December 8</span>
-      <strong id="bookfeat-h" class="bookfeat__title">The Peppermint Cocoa Café</strong>
-      <span class="bookfeat__by">by Lily Rosen &middot; Hollyfield, Book 1</span>
-      <span class="bookfeat__dek">She left Hollyfield at eighteen. He never stopped waiting. A cozy small-town Christmas romance with a snowy café, a fierce grandmother and eleven years of history.</span>
-      <span class="btn btn--peach bookfeat__btn">Pre-order on Kindle</span>
+      <span class="kicker">${esc(bk.status)}</span>
+      <strong class="bookfeat__title">${esc(bk.title)}</strong>
+      <span class="bookfeat__by">by ${esc(bk.author)}${bk.series ? " &middot; " + esc(bk.series) : ""}</span>
+      <span class="bookfeat__dek">${esc(bk.dek)}</span>
+      <span class="btn btn--peach bookfeat__btn">${esc(bk.button || "See the book")}</span>
     </span>
-  </a>
+  </a>`;
+  const bookFeature = !ownBooks.length ? "" : `<section class="bookfeat wrap" aria-labelledby="bookfeat-h">
+  <p class="kicker center">Written right here</p>
+  <h2 id="bookfeat-h" class="h-sec center">Our very own indie author books</h2>
+  <div class="bookfeat__list">${ownBooks.map(bookCard).join("")}</div>
 </section>`;
 
   // 2. The newest post, always featured

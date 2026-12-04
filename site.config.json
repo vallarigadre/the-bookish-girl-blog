@@ -222,5 +222,17 @@
       "blurb": "Turn the heat up: spicy romance books for readers who like their love stories steamy."
     }
   ],
-  "authorPhotoAlt": "Vallari curled up reading by the window"
+  "authorPhotoAlt": "Vallari curled up reading by the window",
+  "ownBooks": [
+    {
+      "title": "The Peppermint Cocoa Café",
+      "author": "Lily Rosen",
+      "series": "Hollyfield, Book 1",
+      "status": "New Christmas romance · out December 8",
+      "dek": "She left Hollyfield at eighteen. He never stopped waiting. A cozy small-town Christmas romance with a snowy café, a fierce grandmother and eleven years of history.",
+      "cover": "peppermint-cocoa-cafe-cover.jpg",
+      "page": "/peppermint-cocoa-cafe/",
+      "button": "Pre-order on Kindle"
+    }
+  ]
 }
