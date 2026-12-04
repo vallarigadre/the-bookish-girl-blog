@@ -504,3 +504,4 @@ h1, h2, h3 { font-family: var(--head); font-weight: 400; line-height: 1.15; lett
 .bookfeat__card:hover .bookfeat__title { text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 600px) { .bookfeat__card { grid-template-columns: 1fr; text-align: center; } .bookfeat__img { max-width: 200px; margin: 0 auto; } .bookfeat__btn { align-self: center; } }
 .bookfeat__list { display: grid; gap: 1.2rem; }
+.shop-cover{margin:0 0 1.6rem}.shop-cover img{width:100%;height:auto;border-radius:16px;display:block}.shop-cover figcaption{text-align:center;color:var(--soft);font-style:italic;margin-top:.5rem}.shop-cover--home{display:block;margin:0 auto 1.4rem;max-width:900px}

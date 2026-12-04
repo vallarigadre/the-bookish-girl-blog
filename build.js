@@ -563,6 +563,7 @@ function homePage(posts) {
     <p class="kicker center">My own little shop</p>
     <h2 id="shop-h" class="h-sec center">The Bookish Girl shop</h2>
     <p class="home-shop__dek center">Cozy things for readers: printables, trackers and bookish merch. ${esc(shop.note || "")}</p>
+    ${shop.cover ? `<a class="shop-cover shop-cover--home" href="/shop/"><img src="${esc(shop.cover)}" alt="${esc(shop.coverAlt || "")}" width="1536" height="1024" loading="lazy"></a>` : ""}
     <div class="ownshop__rail">${picks.map((p) => shopCard(p)).join("")}</div>
     <p class="center"><a class="btn btn--line" href="/shop/">Visit the shop</a></p>
   </div>
@@ -693,6 +694,7 @@ function shopPage() {
   const body = `<section class="wrap shop-page">
   <header class="listing__head"><h1>The Bookish Girl shop</h1>
   <p>Cozy things for readers: digital trackers and printables, and bookish merch made to order. ${esc(shop.note || "")}</p></header>
+  ${shop.cover ? `<figure class="shop-cover"><img src="${esc(shop.cover)}" alt="${esc(shop.coverAlt || "")}" width="1536" height="1024">${shop.coverCaption ? `<figcaption>${esc(shop.coverCaption)}</figcaption>` : ""}</figure>` : ""}
   ${col("merch", "Bookish merch", "Made to order for readers and paid securely with PayPal.", merch)}
   ${col("digital", "Digital downloads", "Trackers and printables, delivered instantly.", digital)}
   <p class="shop-page__foot">Questions about an order? See <a href="/shipping-and-returns/">shipping and returns</a>.</p>
