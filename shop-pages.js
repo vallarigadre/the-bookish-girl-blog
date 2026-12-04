@@ -117,7 +117,7 @@ module.exports = function shopPages({ shop, layout, write, esc, newsletter }) {
   <div class="sp-product">
     <div class="sp-gallery">
       <div class="sp-gallery__main"><img id="sp-main" src="${esc((im[0] || {}).src || "")}" alt="${esc((im[0] || {}).alt || p.title)}" width="1000" height="1000"></div>
-      ${im.length > 1 ? `<div class="sp-thumbs">${im.map((x, i) => `<button class="sp-thumb${i ? "" : " is-on"}" data-src="${esc(x.src)}" data-alt="${esc(x.alt || p.title)}" aria-label="Show image ${i + 1}"><img src="${esc(x.src)}" alt="" loading="lazy" width="160" height="160"></button>`).join("")}</div>` : ""}
+      ${im.length > 1 ? `<div class="sp-thumbs">${im.map((x, i) => `<button class="sp-thumb${i ? "" : " is-on"}"${x.color ? ` data-color="${esc(x.color)}"` : ""} data-src="${esc(x.src)}" data-alt="${esc(x.alt || p.title)}" aria-label="Show image ${i + 1}"><img src="${esc(x.src)}" alt="" loading="lazy" width="160" height="160"></button>`).join("")}</div>` : ""}
     </div>
     <div class="sp-info">
       <p class="sp-info__brand">The Bookish Girl</p>
@@ -153,6 +153,11 @@ module.exports = function shopPages({ shop, layout, write, esc, newsletter }) {
   function unit(){var c=chosen(),e=0;opts.forEach(function(o){e+=Number((o.extra||{})[c[o.name]]||0)});return base+e}
   function qty(){var n=Math.min(4,Math.max(1,parseInt(q.value,10)||1));q.value=n;return n}
   function upd(){var n=qty(),u=unit();document.querySelector("[data-price]").textContent=money(u);document.querySelector("[data-total]").textContent=money(u*n+ship*n);buy.querySelectorAll(".sp-opt").forEach(function(f){var r=f.querySelector("input:checked");f.querySelector("[data-picked]").textContent=r?r.value:""})}
+  var thumbs=[].slice.call(document.querySelectorAll(".sp-thumb"));
+  function pick(b){main.src=b.dataset.src;main.alt=b.dataset.alt;thumbs.forEach(function(x){x.classList.toggle("is-on",x===b)})}
+  function colorSync(){var f=buy.querySelector('.sp-opt[data-opt="Color"] input:checked');if(!f||!thumbs.some(function(t){return t.dataset.color}))return;var c=f.value,first=null;thumbs.forEach(function(t){var ok=!t.dataset.color||t.dataset.color===c;t.hidden=!ok;if(ok&&!first&&t.dataset.color)first=t});if(first)pick(first)}
+  buy.addEventListener("change",function(e){if(e.target.name==="opt-Color")colorSync()});
+  colorSync();
   buy.addEventListener("change",upd);q.addEventListener("input",upd);
   buy.querySelectorAll("[data-q]").forEach(function(b){b.addEventListener("click",function(){q.value=qty()+Number(b.dataset.q);upd()})});
   upd();

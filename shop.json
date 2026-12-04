@@ -197,31 +197,108 @@
       "images": [
         {
           "src": "/images/shop/lifestyle-sweatshirt.jpg",
-          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt styled in a cozy Christmas scene"
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Ash, styled in a cozy Christmas scene",
+          "color": "Ash"
         },
         {
           "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/98502/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
-          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Ash",
+          "color": "Ash"
         },
         {
           "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/100648/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
-          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Ash",
+          "color": "Ash"
         },
         {
           "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/128101/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
-          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Ash",
+          "color": "Ash"
         },
         {
           "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/128102/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
-          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Ash",
+          "color": "Ash"
         },
         {
           "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/128103/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
-          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Ash",
+          "color": "Ash"
         },
         {
           "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25439/98503/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
-          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt"
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Ash",
+          "color": "Ash"
+        },
+        {
+          "src": "/images/shop/lifestyle-sweatshirt-sand.jpg",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Sand, styled in a cozy Christmas scene",
+          "color": "Sand"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25456/98502/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Sand",
+          "color": "Sand"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25456/100648/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Sand",
+          "color": "Sand"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25456/128101/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Sand",
+          "color": "Sand"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25456/128102/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Sand",
+          "color": "Sand"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25456/128103/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Sand",
+          "color": "Sand"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25456/98503/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Sand",
+          "color": "Sand"
+        },
+        {
+          "src": "/images/shop/lifestyle-sweatshirt-pink.jpg",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Light Pink, styled in a cozy Christmas scene",
+          "color": "Light Pink"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25448/98502/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Light Pink",
+          "color": "Light Pink"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25448/100648/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Light Pink",
+          "color": "Light Pink"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25448/128101/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Light Pink",
+          "color": "Light Pink"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25448/128102/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Light Pink",
+          "color": "Light Pink"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25448/128103/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Light Pink",
+          "color": "Light Pink"
+        },
+        {
+          "src": "https://images.printify.com/mockup/6b12923073ece1733d054018/25448/98503/unisex-heavy-blend-crewneck-sweatshirt.jpg?s=1200",
+          "alt": "Hollyfield, Vermont Christmas Market Sweatshirt in Light Pink",
+          "color": "Light Pink"
         }
       ],
       "details": [
