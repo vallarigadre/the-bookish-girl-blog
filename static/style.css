@@ -491,3 +491,15 @@ h1, h2, h3 { font-family: var(--head); font-weight: 400; line-height: 1.15; lett
 .ownshop__rail .ownshop__item img, .ownshop__rail .ownshop__ph { aspect-ratio: 4 / 5; object-fit: cover; }
 .ownshop__rail .ownshop__title { font-size: 1.05rem; }
 @media (max-width: 600px) { .ownshop__rail .ownshop__item { flex-basis: 72%; } }
+
+/* featured book */
+.bookfeat { padding-bottom: clamp(2rem, 5vw, 3.2rem); }
+.bookfeat__card { display: grid; grid-template-columns: minmax(150px, 230px) 1fr; gap: clamp(1.2rem, 4vw, 2.6rem); align-items: center; padding: clamp(1.1rem, 3vw, 1.8rem); border-radius: 18px; background: linear-gradient(135deg, #fbeee8, #f6e3e3); border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.bookfeat__img img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 12px 28px rgba(60, 20, 20, .22); display: block; }
+.bookfeat__text { display: flex; flex-direction: column; gap: .55rem; }
+.bookfeat__title { font-family: var(--serif, Georgia, serif); font-weight: 400; font-size: clamp(1.7rem, 3.4vw, 2.5rem); line-height: 1.1; }
+.bookfeat__by { font-style: italic; color: var(--soft); }
+.bookfeat__dek { color: var(--soft); font-size: 1.05rem; max-width: 38em; }
+.bookfeat__btn { align-self: flex-start; margin-top: .4rem; }
+.bookfeat__card:hover .bookfeat__title { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 600px) { .bookfeat__card { grid-template-columns: 1fr; text-align: center; } .bookfeat__img { max-width: 200px; margin: 0 auto; } .bookfeat__btn { align-self: center; } }

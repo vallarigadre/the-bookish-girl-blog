@@ -505,6 +505,20 @@ function homePage(posts) {
   <div class="hero__media"><div class="hero__frame">${heroImg}</div></div>
 </section>`;
 
+  // 1b. Featured book (Lily Rosen)
+  const bookFeature = !img("peppermint-cocoa-cafe-cover.jpg") ? "" : `<section class="bookfeat wrap" aria-labelledby="bookfeat-h">
+  <a class="bookfeat__card" href="/peppermint-cocoa-cafe/">
+    <span class="bookfeat__img"><img src="/images/peppermint-cocoa-cafe-cover.jpg" alt="The Peppermint Cocoa Café by Lily Rosen book cover" loading="lazy" width="400" height="640"></span>
+    <span class="bookfeat__text">
+      <span class="kicker">New Christmas romance &middot; out December 8</span>
+      <strong id="bookfeat-h" class="bookfeat__title">The Peppermint Cocoa Café</strong>
+      <span class="bookfeat__by">by Lily Rosen &middot; Hollyfield, Book 1</span>
+      <span class="bookfeat__dek">She left Hollyfield at eighteen. He never stopped waiting. A cozy small-town Christmas romance with a snowy café, a fierce grandmother and eleven years of history.</span>
+      <span class="btn btn--peach bookfeat__btn">Pre-order on Kindle</span>
+    </span>
+  </a>
+</section>`;
+
   // 2. The newest post, always featured
   const featured = !newest ? "" : `<section class="newest wrap" aria-labelledby="newest-h">
   <a class="newest__card" href="${newest.url}">
@@ -563,7 +577,7 @@ function homePage(posts) {
     <p><a class="btn btn--line" href="/about/">More about me</a></p>
   </div>
 </section>`;
-  const body = `${hero}\n${featured}\n${readNext}\n${blog}\n${shopRow}\n${aboutStrip}\n${newsletter}`;
+  const body = `${hero}\n${bookFeature}\n${featured}\n${readNext}\n${blog}\n${shopRow}\n${aboutStrip}\n${newsletter}`;
   write("index.html", layout({ path: "/", body, description: site.description }));
 }
 
