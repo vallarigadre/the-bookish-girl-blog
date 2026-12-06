@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><script>
+addEventListener('message',async e=>{if(!/pinterest\.com$/.test(new URL(e.origin).hostname))return;const n=e.data&&e.data.get;if(!n)return;const b=await (await fetch('/images/pins/'+n)).blob();e.source.postMessage({name:n,blob:b},e.origin);});
+parent.postMessage({ready:true},'*');
+</script>
