@@ -7,3 +7,6 @@
 
 /images/brand/*
   Access-Control-Allow-Origin: *
+
+/images/pins/*
+  Access-Control-Allow-Origin: *
