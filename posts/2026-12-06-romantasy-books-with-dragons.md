@@ -29,16 +29,16 @@ I have split them by the kind of dragon story you want, so you can jump straight
 
 Deadly training, a bond that could kill you, and rivals who might become something more. If you loved Basgiath War College, start here.
 
-{{book title="Fourth Wing" author="Rebecca Yarros" link="https://www.amazon.com/dp/B0BGDM197Q?tag=creativedi03c-20" cover="" tropes="dragon riders, war college, enemies to lovers" ku="yes" series="The Empyrean, book 1" asin="B0BGDM197Q"}}
+{{book title="Fourth Wing" author="Rebecca Yarros" link="https://link.amazon/B02k0X9iu" cover="" tropes="dragon riders, war college, enemies to lovers" ku="yes" series="The Empyrean, book 1" asin="B0BGDM197Q"}}
 Violet Sorrengail planned a quiet life as a scribe, until her mother, the commanding general, sends her into the brutal training to become a dragon rider. Dragons do not bond with fragile humans, and plenty of her classmates would happily see her fail. If you somehow have not read it yet, it is the book that started this whole dragon craze, and it is now on Kindle Unlimited.
 
-{{book title="Kingdom of Shadows and Wings" author="Nina Frost" link="https://www.amazon.com/dp/B0DJC1LLY1?tag=creativedi03c-20" cover="" tropes="flight academy, dragons, sister swap" ku="yes" series="Dragons of Tirene, book 1 (complete)" asin="B0DJC1LLY1"}}
+{{book title="Kingdom of Shadows and Wings" author="Nina Frost" link="https://link.amazon/B0bXdsQyR" cover="" tropes="flight academy, dragons, sister swap" ku="yes" series="Dragons of Tirene, book 1 (complete)" asin="B0DJC1LLY1"}}
 Lark Axton has spent her whole life behind castle walls, and now she is ordered to take her missing sister's place at a flight academy where warriors learn to control dragons. The catch is that Lark is terrified of flying. It is a bestseller with thousands of reader ratings, and the whole series is finished, so you can binge it straight through.
 
-{{book title="Flameborne: Chosen" author="Aimee Lynn" link="https://www.amazon.com/dp/B0FBYZPY4P?tag=creativedi03c-20" cover="" tropes="dragon rider academy, fated mates, forced proximity" ku="yes" series="Emberquell Academy, book 1 (complete)" asin="B0FBYZPY4P"}}
+{{book title="Flameborne: Chosen" author="Aimee Lynn" link="https://link.amazon/B01YiwDSQ" cover="" tropes="dragon rider academy, fated mates, forced proximity" ku="yes" series="Emberquell Academy, book 1 (complete)" asin="B0FBYZPY4P"}}
 A broken heroine and her dragon take on centuries of tradition and the men who are determined to keep it. Expect a slow burn, a fantasy academy setting, and a hero who makes it very clear that nobody touches her. All four books in the series are out.
 
-{{book title="Wings of Silver and Lilac" author="Robyn Wolfe" link="https://www.amazon.com/dp/B0FSX2GDLH?tag=creativedi03c-20" cover="" tropes="dragon touched, slow burn, deadly trials" ku="yes" series="Dragon Touched, book 1" asin="B0FSX2GDLH"}}
+{{book title="Wings of Silver and Lilac" author="Robyn Wolfe" link="https://link.amazon/B022NFmKd" cover="" tropes="dragon touched, slow burn, deadly trials" ku="yes" series="Dragon Touched, book 1" asin="B0FSX2GDLH"}}
 Cara has survived the streets of Easthaven with her wits and a strange birthmark that burns when danger is near. When she learns what that mark really means, she is pulled into a world of dragons, dangerous trials and political betrayal. It is a newer, smaller series, but readers who love a long slow burn are finding it fast.
 
 ![A cozy reading nook with a stack of fantasy paperbacks with dragon covers, a glowing lantern and a cream knit blanket](/images/romantasy-books-with-dragons-2.jpg)
@@ -47,26 +47,26 @@ Cara has survived the streets of Easthaven with her wits and a strange birthmark
 
 For when you want the dragon to be the love interest. These lean steamier and more romance-forward.
 
-{{book title="Dragon Bound" author="Thea Harrison" link="https://www.amazon.com/dp/B004Q7DQLS?tag=creativedi03c-20" cover="" tropes="dragon shifter, enemies to lovers, paranormal" series="Elder Races, book 1" asin="B004Q7DQLS"}}
+{{book title="Dragon Bound" author="Thea Harrison" link="https://link.amazon/B0c5rTzhC" cover="" tropes="dragon shifter, enemies to lovers, paranormal" series="Elder Races, book 1" asin="B004Q7DQLS"}}
 Pia Giovanni has spent her life keeping her head down, until she is blackmailed into stealing a coin from a dragon's hoard. The dragon is not the forgiving type, and he comes looking for her. It won a RITA Award, and it kicked off a long-running series that many readers credit with their love of dragon shifters.
 
-{{book title="Dragonfall" author="L. R. Lam" link="https://www.amazon.com/dp/B0B96PM3MY?tag=creativedi03c-20" cover="" tropes="dragon in human form, thief, slow burn" series="Dragon Scales, book 1 (complete)" asin="B0B96PM3MY"}}
+{{book title="Dragonfall" author="L. R. Lam" link="https://link.amazon/B03byZkHs" cover="" tropes="dragon in human form, thief, slow burn" series="Dragon Scales, book 1 (complete)" asin="B0B96PM3MY"}}
 Long ago, humans betrayed the dragons and banished them, and now their descendants worship dragons as gods. Then a thief crosses paths with the last male dragon, trapped in human form, and an ancient artifact binds them together. It is a slow-burn, queer-norm fantasy, and the duology is complete.
 
-{{book title="Dragon Marked" author="Stephany Wallace" link="https://www.amazon.com/dp/B08K9CTQCH?tag=creativedi03c-20" cover="" tropes="dragon rider, princess, steamy" ku="yes" series="Rise of the Dragon Master, book 1" asin="B08K9CTQCH"}}
+{{book title="Dragon Marked" author="Stephany Wallace" link="https://link.amazon/B05NtJgZt" cover="" tropes="dragon rider, princess, steamy" ku="yes" series="Rise of the Dragon Master, book 1" asin="B08K9CTQCH"}}
 A headstrong princess, a dragon bond and a romance with steamy scenes make this an easy, addictive pick for Kindle Unlimited readers. It is the first of five books, so there is plenty to binge if you get hooked.
 
 ## Epic dragon fantasy with romance
 
 Bigger worlds, slower burns and dragons with real history behind them. These are perfect for a long winter weekend.
 
-{{book title="The Priory of the Orange Tree" author="Samantha Shannon" link="https://www.amazon.com/dp/B07DDGX4KY?tag=creativedi03c-20" cover="" tropes="dragons, sapphic romance, queendom" series="The Roots of Chaos" asin="B07DDGX4KY"}}
+{{book title="The Priory of the Orange Tree" author="Samantha Shannon" link="https://link.amazon/B0aA7mBb9" cover="" tropes="dragons, sapphic romance, queendom" series="The Roots of Chaos" asin="B07DDGX4KY"}}
 The House of Berethnet has ruled the queendom of Inys for a thousand years, and an ancient evil is stirring again. This is a huge, standalone epic with dragons on both sides of an old war and a slow, tender romance between two women. It is long, but it is the one fantasy readers keep pressing into each other's hands.
 
-{{book title="A Shadow in the Ember" author="Jennifer L. Armentrout" link="https://www.amazon.com/dp/B08Z2ZJSR3?tag=creativedi03c-20" cover="" tropes="draken, arranged marriage, slow burn" ku="yes" series="Flesh and Fire, book 1" asin="B08Z2ZJSR3"}}
+{{book title="A Shadow in the Ember" author="Jennifer L. Armentrout" link="https://link.amazon/B05OF2p7K" cover="" tropes="draken, arranged marriage, slow burn" ku="yes" series="Flesh and Fire, book 1" asin="B08Z2ZJSR3"}}
 Seraphena has been promised to a Primal since before she was born, and she has trained her whole life for a dangerous mission of her own. Set in the same world as From Blood and Ash, it brings in the draken, dragons that can also take human form. It is steamy, dramatic and on Kindle Unlimited, along with the rest of the series.
 
-{{book title="To Cage a God" author="Elizabeth May" link="https://www.amazon.com/dp/B0C3C2SCF8?tag=creativedi03c-20" cover="" tropes="draconic gods, sisters, Imperial Russia inspired" series="These Monstrous Gods, book 1" asin="B0C3C2SCF8"}}
+{{book title="To Cage a God" author="Elizabeth May" link="https://link.amazon/B04WR7jdd" cover="" tropes="draconic gods, sisters, Imperial Russia inspired" series="These Monstrous Gods, book 1" asin="B0C3C2SCF8"}}
 Using ancient secrets, Galina and Sera's mother grafted gods into their bones, turning the sisters into living weapons raised to overthrow an empire. Set in a dark, Imperial Russia-inspired world full of draconic gods, it is perfect if you want your dragons a little more terrifying. The romance is woven through a much bigger story of revolution.
 
 ![A rainy window with fairy lights, a lit candle and three fantasy paperbacks with gold and crimson dragon covers on a windowsill](/images/romantasy-books-with-dragons-3.jpg)
