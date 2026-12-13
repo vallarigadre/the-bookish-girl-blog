@@ -8,6 +8,8 @@ const TAG = "creativedi03c-20";
 const MARKET = "www.amazon.com";
 const FRESH_MS = 23 * 3600 * 1000;
 const MISS_MS = 6 * 3600 * 1000;
+// Misses saved before the itemsResult fix (13 Dec 2026) were not real misses, so they are fetched again.
+const FIX_AT = Date.parse("2026-12-13T11:45:00Z");
 const ASIN = /^[A-Z0-9]{10}$/;
 
 function tokenEndpoint(version) {
@@ -60,7 +62,8 @@ async function getItems(token, batch, info) {
   if (info && info.raw !== undefined) info.raw = text.slice(0, 2500);
   const j = JSON.parse(text);
   const found = {};
-  for (const it of (j.itemResults && j.itemResults.items) || []) {
+  const res = j.itemsResult || j.itemResults || {};
+  for (const it of res.items || []) {
     const u = it && it.images && it.images.primary && it.images.primary.large && it.images.primary.large.url;
     if (it.asin && u && /^https:\/\/[a-z0-9.-]*(media-amazon|ssl-images-amazon|images-amazon)\.com\//.test(u)) found[it.asin] = u;
   }
@@ -84,7 +87,7 @@ export async function onRequestGet({ request, env }) {
       const need = [];
       for (const a of asins) {
         const row = await db.prepare(`SELECT url, fetched FROM covers WHERE asin = ?`).bind(a).first();
-        const ok = !fresh && row && (row.url ? now - row.fetched < FRESH_MS : now - row.fetched < MISS_MS);
+        const ok = !fresh && row && (row.url ? now - row.fetched < FRESH_MS : row.fetched > FIX_AT && now - row.fetched < MISS_MS);
         if (ok) {
           if (row.url) out[a] = row.url;
           info.cached++;
