@@ -108,10 +108,16 @@ ${descHtml}
 
 // Tag Amazon links, mark them sponsored, and open outside links in a new tab.
 function processLinks(html) {
+  return processLinksInner(html).replace(/(https:\/\/www\.amazon\.com\/[^"#]*)#own"/g, '$1"');
+}
+function processLinksInner(html) {
   return html.replace(/<a href="([^"]+)"([^>]*)>/g, (m, href, rest) => {
     let url = href.replace(/&amp;/g, "&");
+    // A link ending in #own is one of V's own books: keep it untagged.
+    const own = /#own$/.test(url);
+    if (own) url = url.replace(/#own$/, "");
     const isAmazon = /^https?:\/\/(www\.)?(amazon\.com|amzn\.to|a\.co|link\.amazon)\//i.test(url);
-    if (isAmazon && /amazon\.com/i.test(url) && site.amazonTag) {
+    if (isAmazon && !own && /amazon\.com/i.test(url) && site.amazonTag) {
       if (/[?&]tag=/.test(url)) url = url.replace(/([?&])tag=[^&#]*/, "$1tag=" + site.amazonTag);
       else url += (url.includes("?") ? "&" : "?") + "tag=" + site.amazonTag;
     }

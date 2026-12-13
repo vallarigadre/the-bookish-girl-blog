@@ -72,6 +72,13 @@ Emily planned two quiet weeks home alone for Christmas. Then she flirts with her
 {{book title="Frigid" author="J. Lynn" link="https://www.amazon.com/dp/B0741DF963?tag=creativedi03c-20" cover="" tropes="childhood best friends, snowed in, romantic suspense" series="Frigid Series, book 1 (complete, 2 books)" asin="B0741DF963"}}
 Sydney has been in love with her best friend Kyler for years, but he is not the settling-down type. A ski trip strands them in a snowbound cabin, and things get complicated fast, especially when it becomes clear they may not be alone out there. J. Lynn is Jennifer L. Armentrout writing contemporary romance, and the duology is complete.
 
+## Bonus: a snowy small-town Christmas read
+
+Not a snowed in story, but if you want a whole town covered in snow for your next read, this one is close to my heart.
+
+{{book title="The Peppermint Cocoa Café" author="Lily Rosen" link="https://www.amazon.com/dp/B0HTK9KPLQ#own" cover="" tropes="small town, friends to lovers, cozy café" ku="yes" series="Hollyfield, book 1" asin="B0HTK9KPLQ"}}
+After a very public scene and a video the whole office won't stop sharing, Elle Hart drives home at midnight to Hollyfield, Vermont, and her grandmother's café. Jess, the boy she left behind eleven years ago, is still there, trying to keep his family's inn standing through one more winter. Snowy mornings behind the café counter, a fierce and funny grandmother and very good hot chocolate. Full disclosure: The Bookish Girl has a personal connection to this one.
+
 ## Which one should you read first?
 
 If you want a full-length cabin romance with lots of heat, start with The Two Week Roommate. If you have one evening and a mug of cocoa, pick One Bed for Christmas or Booked for Christmas. For a sweeter, more emotional story, go with Eight Perfect Hours. And if you love a little danger with your romance, Frigid is the one.
