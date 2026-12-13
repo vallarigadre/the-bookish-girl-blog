@@ -1,13 +1,13 @@
 ---
 title: The Peppermint Cocoa Café
-description: "A cozy small-town Christmas romance by Lily Rosen. Hollyfield Book 1. Out December 8 on Kindle, pre-order now."
+description: "A cozy small-town Christmas romance by Lily Rosen. Hollyfield Book 1. Out now on Kindle and Kindle Unlimited."
 ---
 
 <p style="text-align:center"><img src="/images/peppermint-cocoa-cafe-cover.jpg" alt="The Peppermint Cocoa Café by Lily Rosen book cover" width="400" height="640" style="max-width:320px;width:100%;height:auto;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.18)"></p>
 
-<p style="text-align:center"><strong>A Small-Town Christmas Romance</strong><br>Hollyfield, Book 1 · by Lily Rosen<br>Out December 8 on Kindle</p>
+<p style="text-align:center"><strong>A Small-Town Christmas Romance</strong><br>Hollyfield, Book 1 · by Lily Rosen<br>Out now on Kindle</p>
 
-<p style="text-align:center"><a class="btn btn--peach" href="https://www.amazon.com/dp/B0HTK9KPLQ">Pre-order on Amazon</a></p>
+<p style="text-align:center"><a class="btn btn--peach" href="https://www.amazon.com/dp/B0HTK9KPLQ">Get it on Amazon</a></p>
 
 ## She left Hollyfield at eighteen. He never stopped waiting.
 
