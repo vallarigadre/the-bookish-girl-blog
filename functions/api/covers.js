@@ -43,7 +43,7 @@ async function getToken(env, db) {
   return j.access_token;
 }
 
-async function getItems(token, batch) {
+async function getItems(token, batch, info) {
   const r = await fetch("https://creatorsapi.amazon/catalog/v1/getItems", {
     method: "POST",
     headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", "x-marketplace": MARKET },
@@ -56,7 +56,9 @@ async function getItems(token, batch) {
     }),
   });
   if (!r.ok) throw new Error(`getItems ${r.status}: ${(await r.text()).slice(0, 300)}`);
-  const j = await r.json();
+  const text = await r.text();
+  if (info && info.raw !== undefined) info.raw = text.slice(0, 2500);
+  const j = JSON.parse(text);
   const found = {};
   for (const it of (j.itemResults && j.itemResults.items) || []) {
     const u = it && it.images && it.images.primary && it.images.primary.large && it.images.primary.large.url;
@@ -71,6 +73,9 @@ export async function onRequestGet({ request, env }) {
   const asins = [...new Set((url.searchParams.get("asins") || "").split(",").map((s) => s.trim().toUpperCase()).filter((a) => ASIN.test(a)))].slice(0, 40);
   const out = {};
   const info = { configured: !!(env.AMAZON_CREDENTIAL_ID && env.AMAZON_CREDENTIAL_SECRET), cached: 0, fetched: 0, errors: [] };
+  // debug=1&fresh=1 skips the cache and shows Amazon's raw answer, for troubleshooting.
+  const fresh = debug && url.searchParams.get("fresh") === "1";
+  if (fresh) info.raw = "";
   try {
     if (asins.length && env.DB) {
       const db = env.DB;
@@ -79,7 +84,7 @@ export async function onRequestGet({ request, env }) {
       const need = [];
       for (const a of asins) {
         const row = await db.prepare(`SELECT url, fetched FROM covers WHERE asin = ?`).bind(a).first();
-        const ok = row && (row.url ? now - row.fetched < FRESH_MS : now - row.fetched < MISS_MS);
+        const ok = !fresh && row && (row.url ? now - row.fetched < FRESH_MS : now - row.fetched < MISS_MS);
         if (ok) {
           if (row.url) out[a] = row.url;
           info.cached++;
@@ -90,7 +95,7 @@ export async function onRequestGet({ request, env }) {
         for (let i = 0; i < need.length; i += 10) {
           const batch = need.slice(i, i + 10);
           if (i) await new Promise((r) => setTimeout(r, 1100));
-          const found = await getItems(token, batch);
+          const found = await getItems(token, batch, info);
           for (const a of batch) {
             if (found[a]) out[a] = found[a];
             await db.prepare(`INSERT OR REPLACE INTO covers (asin, url, fetched) VALUES (?, ?, ?)`).bind(a, found[a] || "", Date.now()).run();
