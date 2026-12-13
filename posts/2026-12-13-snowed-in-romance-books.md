@@ -27,16 +27,16 @@ It is forced proximity at its coziest, and it is exactly what I want to read whe
 
 The classic setup: a blizzard, a remote cabin and two people who drive each other up the wall.
 
-{{book title="The Two Week Roommate" author="Roxie Noir" link="https://www.amazon.com/s?k=The+Two+Week+Roommate+Roxie+Noir&tag=creativedi03c-20" cover="" tropes="snowed in, childhood enemies, grumpy sunshine" ku="yes" series="Wildwood Society Romance, book 2 (standalone)" heat="Spicy"}}
+{{book title="The Two Week Roommate" author="Roxie Noir" link="https://link.amazon/B0cFtgFLM" cover="" tropes="snowed in, childhood enemies, grumpy sunshine" ku="yes" series="Wildwood Society Romance, book 2 (standalone)" heat="Spicy"}}
 A forest ranger rescues her in a blizzard, and now she is stuck in his remote cabin for two weeks. The catch? He is the boy who nearly ruined her life when they were kids. It is a funny, high-heat forced proximity romance, and it reads perfectly well on its own.
 
-{{book title="Happy Trail" author="Daisy Prescott" link="https://www.amazon.com/dp/B07VQ35G4V?tag=creativedi03c-20" cover="" tropes="trapped together, park ranger, opposites attract" ku="yes" series="Park Ranger, book 1" asin="B07VQ35G4V"}}
+{{book title="Happy Trail" author="Daisy Prescott" link="https://link.amazon/B02KpZTYT" cover="" tropes="trapped together, park ranger, opposites attract" ku="yes" series="Park Ranger, book 1" asin="B07VQ35G4V"}}
 Daisy Prescott calls this one a trapped together forced proximity romance, and it stars a rule-following park ranger whose life of moving from park to park suits her just fine, until she is stuck in close quarters. Prescott writes warm, witty romance with real grown-ups, and it is the first of two Park Ranger books.
 
-{{book title="Storm" author="Carian Cole" link="https://www.amazon.com/dp/B00O11I5CY?tag=creativedi03c-20" cover="" tropes="blizzard, strangers, rock star" series="Ashes & Embers, book 1" asin="B00O11I5CY"}}
+{{book title="Storm" author="Carian Cole" link="https://link.amazon/B09OatpmW" cover="" tropes="blizzard, strangers, rock star" series="Ashes & Embers, book 1" asin="B00O11I5CY"}}
 A string of bad luck leaves Evelyn trapped in a blizzard for forty-eight hours in the back of a pickup truck with a tattooed stranger. What she doesn't know is that he is a famous musician. It is the first book in a series of interconnected rock star romances, so you can keep going after the snow melts.
 
-{{book title="Eight Perfect Hours" author="Lia Louis" link="https://www.amazon.com/dp/B08LDVYNZN?tag=creativedi03c-20" cover="" tropes="snowstorm, strangers, fate" asin="B08LDVYNZN"}}
+{{book title="Eight Perfect Hours" author="Lia Louis" link="https://link.amazon/B0hYnZsix" cover="" tropes="snowstorm, strangers, fate" asin="B08LDVYNZN"}}
 Noelle and Sam meet by chance during a snowstorm and spend eight perfect hours stuck side by side, sure they will never see each other again. Then fate keeps throwing them together. This one is less steamy and more swoony, perfect if you love a slow, heartfelt love story.
 
 ![A cozy cabin window seat with a cream knit blanket, a mug of cocoa and a stack of romance paperbacks while snow falls outside](/images/snowed-in-romance-books-2.jpg)
@@ -45,16 +45,16 @@ Noelle and Sam meet by chance during a snowstorm and spend eight perfect hours s
 
 All the snowed in drama, with Christmas lights on top.
 
-{{book title="Booked for Christmas" author="Lily Menon" link="https://www.amazon.com/dp/B08HKZCJPX?tag=creativedi03c-20" cover="" tropes="author and critic, enemies to lovers, holiday novella" asin="B08HKZCJPX"}}
+{{book title="Booked for Christmas" author="Lily Menon" link="https://link.amazon/B01FbrLKw" cover="" tropes="author and critic, enemies to lovers, holiday novella" asin="B08HKZCJPX"}}
 Novelist Sophie Hart can't stand Evan Wolfe, the book critic who loves tearing apart her romance novels. After a holiday party, a snowstorm leaves the two of them stranded alone together at her cabin. It is a short, funny novella, perfect for one cozy evening.
 
-{{book title="Christmas Inn Maine" author="Chelsea M. Cameron" link="https://www.amazon.com/dp/B0832DXDPG?tag=creativedi03c-20" cover="" tropes="snowed in, coworker rivals, sapphic holiday romance" asin="B0832DXDPG"}}
+{{book title="Christmas Inn Maine" author="Chelsea M. Cameron" link="https://link.amazon/B070f8awC" cover="" tropes="snowed in, coworker rivals, sapphic holiday romance" asin="B0832DXDPG"}}
 Colden just wants a quiet Christmas alone in a seaside cottage. Then the rental turns out not to exist, and she ends up snowed in at an inn owned by the family of her most-hated coworker. It is a sweet, low-stress sapphic holiday romance with a big, warm family at its center.
 
-{{book title="Just for the Holidays..." author="Adriana Herrera" link="https://www.amazon.com/s?k=Just+for+the+Holidays+Adriana+Herrera&tag=creativedi03c-20" cover="" tropes="snowed in, second chance, fake relationship" series="Sambrano Studios, book 2"}}
+{{book title="Just for the Holidays..." author="Adriana Herrera" link="https://link.amazon/B01HdCC4T" cover="" tropes="snowed in, second chance, fake relationship" series="Sambrano Studios, book 2"}}
 A casting director and the actor she needs for her film are trying very hard to keep things professional. Then a snowstorm strands them together at Christmas. It mixes second chances, a fake relationship and Caribbean holiday traditions into one steamy, short read.
 
-{{book title="Snowed In & Set Up" author="Whitley Cox" link="https://www.amazon.com/dp/B07DXM55D2?tag=creativedi03c-20" cover="" tropes="snowed-in cabin, matchmaking, holiday romance" ku="yes" heat="Spicy" asin="B07DXM55D2"}}
+{{book title="Snowed In & Set Up" author="Whitley Cox" link="https://link.amazon/B09W86mGV" cover="" tropes="snowed-in cabin, matchmaking, holiday romance" ku="yes" heat="Spicy" asin="B07DXM55D2"}}
 Six lonely singles are tricked into spending Christmas together in a romantic cabin in Washington's snowy Snoqualmie Pass. Five snowy nights, a lot of mistletoe and more than one couple falling hard. A fun pick if you like a group setup with plenty of heat.
 
 ![A frosty window with snow falling outside, warm fairy lights along the frame and three romance paperbacks standing on the sill beside a lit candle](/images/snowed-in-romance-books-3.jpg)
@@ -63,13 +63,13 @@ Six lonely singles are tricked into spending Christmas together in a romantic ca
 
 When the person you are snowed in with is someone you have known forever.
 
-{{book title="One Bed for Christmas" author="Jackie Lau" link="https://www.amazon.com/dp/B07LC3ZNN5?tag=creativedi03c-20" cover="" tropes="friends to lovers, only one bed, holiday novella" series="Baldwin Village novella" asin="B07LC3ZNN5"}}
+{{book title="One Bed for Christmas" author="Jackie Lau" link="https://link.amazon/B03QQHRAL" cover="" tropes="friends to lovers, only one bed, holiday novella" series="Baldwin Village novella" asin="B07LC3ZNN5"}}
 Wes has had a crush on his best friend Caitlin for more than a decade. When a snowstorm knocks out the heat in his apartment before Christmas, she invites him to share her bed to stay warm. It is a short, lighthearted friends to lovers novella, and it works as a standalone.
 
-{{book title="Merrily Mine" author="Jennifer Chipman" link="https://www.amazon.com/dp/B0FTWDYQB4?tag=creativedi03c-20" cover="" tropes="brother's best friend, snowed in, age gap" ku="yes" series="Best Friends Book Club novella" asin="B0FTWDYQB4"}}
+{{book title="Merrily Mine" author="Jennifer Chipman" link="https://link.amazon/B0elPDRnD" cover="" tropes="brother's best friend, snowed in, age gap" ku="yes" series="Best Friends Book Club novella" asin="B0FTWDYQB4"}}
 Emily planned two quiet weeks home alone for Christmas. Then she flirts with her brother's newly divorced best friend at the local bar, and soon she is snowed in with him. A short, spicy-sweet novella for when you want the forbidden feeling without a long commitment.
 
-{{book title="Frigid" author="J. Lynn" link="https://www.amazon.com/dp/B0741DF963?tag=creativedi03c-20" cover="" tropes="childhood best friends, snowed in, romantic suspense" series="Frigid Series, book 1 (complete, 2 books)" asin="B0741DF963"}}
+{{book title="Frigid" author="J. Lynn" link="https://link.amazon/B0acCARvW" cover="" tropes="childhood best friends, snowed in, romantic suspense" series="Frigid Series, book 1 (complete, 2 books)" asin="B0741DF963"}}
 Sydney has been in love with her best friend Kyler for years, but he is not the settling-down type. A ski trip strands them in a snowbound cabin, and things get complicated fast, especially when it becomes clear they may not be alone out there. J. Lynn is Jennifer L. Armentrout writing contemporary romance, and the duology is complete.
 
 ## Bonus: a snowy small-town Christmas read
