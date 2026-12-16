@@ -1,13 +1,19 @@
-/* Pretty Little Rituals: private reader stats. Counts page views, read-throughs and Amazon link clicks,
+/* Private reader stats for V's blogs. Counts page views, read-throughs and Amazon link clicks,
    plus which platform the visit came from. No cookies, nothing that identifies a reader.
-   Results show on /admin/. */
+   Served from blog.thebookishgirl.in and also loaded by halfdecentman.com and mangasekai.blog:
+   <script defer src="https://blog.thebookishgirl.in/t.js" data-site="hdm" data-endpoint="https://blog.thebookishgirl.in/api/t"></script>
+   With no data attributes it counts for The Bookish Girl Blog and sends to /api/t on the same site. */
 (function () {
+  var me = document.currentScript;
+  var SITE = (me && me.getAttribute("data-site")) || "tbg";
+  var ENDPOINT = (me && me.getAttribute("data-endpoint")) || "/api/t";
+
   try { if (localStorage.getItem("tln_notrack") === "1") return; } catch (e) {}
   if (navigator.webdriver) return;
   if (location.hostname === "localhost" || location.hostname === "127.0.0.1") return;
 
   var path = location.pathname;
-  var title = (document.title || "").replace(/\s*\|\s*Pretty Little Rituals\s*$/, "");
+  var title = (document.title || "").replace(/\s*[|·-]\s*(The Bookish Girl|Half Decent Man|Mangasekai)[^|]*$/i, "");
 
   function host(u) { try { return new URL(u).hostname.replace(/^www\./, "").toLowerCase(); } catch (e) { return ""; } }
 
@@ -33,8 +39,15 @@
     };
     if (u) return name(u) || u.slice(0, 30);
     var h = host(document.referrer);
-    if (!h || h === location.hostname) return null;
-    return name(h) || h.slice(0, 40);
+    if (h === location.hostname.replace(/^www\./, "")) return null;
+    if (h) return name(h) || h.slice(0, 40);
+    // No tag and no referrer: in-app browsers name themselves in the user agent.
+    var ua = navigator.userAgent || "";
+    if (/Barcelona/.test(ua)) return "Threads";
+    if (/Instagram/.test(ua)) return "Instagram";
+    if (/FBAN|FBAV|FB_IAB|FBIOS/.test(ua)) return "Facebook";
+    if (/Pinterest/.test(ua)) return "Pinterest";
+    return null;
   }
 
   var src = null;
@@ -46,12 +59,12 @@
   }
 
   function send(data) {
-    data.p = path; data.ti = title; data.s = src;
+    data.site = SITE; data.p = path; data.ti = title; data.s = src;
     var body = JSON.stringify(data);
     try {
-      if (navigator.sendBeacon && navigator.sendBeacon("/api/t", body)) return;
+      if (navigator.sendBeacon && navigator.sendBeacon(ENDPOINT, body)) return;
     } catch (e) {}
-    try { fetch("/api/t", { method: "POST", body: body, keepalive: true }); } catch (e) {}
+    try { fetch(ENDPOINT, { method: "POST", body: body, keepalive: true, mode: "no-cors" }); } catch (e) {}
   }
 
   function once(key) {
@@ -65,12 +78,12 @@
   // 1. A view, once per page per visit.
   if (once("tln_v:" + path)) send({ t: "view" });
 
-  // 2. A read: the reader scrolled at least 60% of the way through the story.
-  var prose = document.querySelector(".post .prose");
-  if (prose && path.indexOf("/posts/") === 0) {
+  // 2. A read: on a post, the reader scrolled at least 60% of the way through the page.
+  if (/\/(posts?|blog|reviews?)\//.test(path)) {
     var check = function () {
-      var r = prose.getBoundingClientRect();
-      if (window.innerHeight - r.top >= r.height * 0.6) {
+      var doc = document.documentElement;
+      var seen = (window.scrollY || doc.scrollTop) + window.innerHeight;
+      if (seen >= doc.scrollHeight * 0.6) {
         window.removeEventListener("scroll", check);
         if (once("tln_r:" + path)) send({ t: "read" });
       }
@@ -78,14 +91,13 @@
     window.addEventListener("scroll", check, { passive: true });
   }
 
-  // 3. Amazon link clicks: which product, where in the post.
-  var links = Array.prototype.slice.call(document.querySelectorAll("a.shop-link"));
+  // 3. Amazon link clicks: which product, where on the page.
+  var AMAZON = /amazon\.com|amzn\.to|a\.co\//i;
   var onClick = function (e) {
     if (e.type === "auxclick" && e.button !== 1) return;
-    var a = e.target.closest && e.target.closest("a.shop-link");
-    if (!a) return;
-    var inList = !!a.closest("li");
-    send({ t: "click", h: a.href.slice(0, 300), x: (a.textContent || "").trim().slice(0, 120), w: inList ? "list" : "story", n: links.indexOf(a) + 1 });
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || !AMAZON.test(a.href)) return;
+    send({ t: "click", h: a.href.slice(0, 300), x: (a.textContent || "").trim().slice(0, 120), w: a.closest("li") ? "list" : "story" });
   };
   document.addEventListener("click", onClick, true);
   document.addEventListener("auxclick", onClick, true);

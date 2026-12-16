@@ -88,7 +88,7 @@
   "shopUrl": "",
   "products": [],
   "newsletter": true,
-  "stats": false,
+  "stats": true,
   "trendingLabel": "Trending now",
   "authorBio": "I read every day, so these lists come from a reader, not a robot: the romance tropes I can't resist, the mysteries and thrillers that keep me up past midnight, the cozy feel-good books that feel like a hug, and the Kindle Unlimited finds worth your time.",
   "banner": {
