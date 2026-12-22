@@ -1,0 +1,43 @@
+name: Sync photos
+
+# Copies blog photos and pins waiting at https://blog.thebookishgirl.in/api/stash into static/
+# and commits any that are new or changed. Started by Claude after it posts new photos.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/sync-photos-request"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download waiting photos
+        run: |
+          set -e
+          sleep 5
+          curl -fsS "https://blog.thebookishgirl.in/api/stash?list=1" -o /tmp/list.json
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.parse
+          items = json.load(open("/tmp/list.json"))
+          print(f"{len(items)} waiting")
+          for it in items:
+              name = it["name"]
+              dest = os.path.join("static", name)
+              os.makedirs(os.path.dirname(dest), exist_ok=True)
+              url = "https://blog.thebookishgirl.in/api/stash?name=" + urllib.parse.quote(name)
+              subprocess.run(["curl", "-fsS", url, "-o", dest], check=True)
+              print("got", dest)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          git add static/images static/pins 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Publish: photos and pins from ChatGPT"
+          git push
