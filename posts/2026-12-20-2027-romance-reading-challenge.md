@@ -28,30 +28,30 @@ To make it easy, I picked one book for every square below, in the same order as 
 
 ## Row one: the big five tropes
 
-{{book title="Red, White & Royal Blue" author="Casey McQuiston" link="https://www.amazon.com/dp/B07J4LPZRN?tag=creativedi03c-20" cover="" tropes="enemies to lovers, secret romance, royals" ku="yes" asin="B07J4LPZRN"}}
+{{book title="Red, White & Royal Blue" author="Casey McQuiston" link="https://link.amazon/B0izba8kp" cover="" tropes="enemies to lovers, secret romance, royals" ku="yes" asin="B07J4LPZRN"}}
 America's First Son and the Prince of Wales cannot stand each other, until a tabloid photo forces them into a staged friendship. The fake friendship turns into a very real, very secret romance. Square: enemies to lovers.
 
-{{book title="The Love Hypothesis" author="Ali Hazelwood" link="https://www.amazon.com/dp/B08T6XN4FP?tag=creativedi03c-20" cover="" tropes="grumpy sunshine, fake dating, academia" series="The Love Hypothesis, book 1" asin="B08T6XN4FP"}}
+{{book title="The Love Hypothesis" author="Ali Hazelwood" link="https://link.amazon/B0ilCXECG" cover="" tropes="grumpy sunshine, fake dating, academia" series="The Love Hypothesis, book 1" asin="B08T6XN4FP"}}
 To convince her best friend she is dating, PhD student Olive kisses the first man she sees, who happens to be the department's most feared young professor. He plays along, and the grumpy one falls hard. Square: grumpy sunshine.
 
-{{book title="The Spanish Love Deception" author="Elena Armas" link="https://www.amazon.com/dp/B09HJDSQ5P?tag=creativedi03c-20" cover="" tropes="fake dating, coworkers, wedding in Spain" ku="yes" series="The Love Deception, book 1" asin="B09HJDSQ5P"}}
+{{book title="The Spanish Love Deception" author="Elena Armas" link="https://link.amazon/B09or9LHa" cover="" tropes="fake dating, coworkers, wedding in Spain" ku="yes" series="The Love Deception, book 1" asin="B09HJDSQ5P"}}
 Catalina needs a date for her sister's wedding in Spain, and the only volunteer is the coworker who drives her up the wall. A slow, swoony fake relationship with a big family wedding at the center. Square: fake dating.
 
-{{book title="Happy Place" author="Emily Henry" link="https://www.amazon.com/dp/B0B7L29TB7?tag=creativedi03c-20" cover="" tropes="second chance, exes, friend group vacation" asin="B0B7L29TB7"}}
+{{book title="Happy Place" author="Emily Henry" link="https://link.amazon/B0hIT289i" cover="" tropes="second chance, exes, friend group vacation" asin="B0B7L29TB7"}}
 Harriet and Wyn broke up five months ago, but they have not told their friends. So for one week at their yearly beach cottage trip, they pretend to still be together. Square: second chance.
 
-{{book title="Part of Your World" author="Abby Jimenez" link="https://www.amazon.com/dp/B09BN2WNPP?tag=creativedi03c-20" cover="" tropes="small town, opposites attract, age gap" ku="yes" series="Part of Your World, book 1 of 3" asin="B09BN2WNPP"}}
+{{book title="Part of Your World" author="Abby Jimenez" link="https://link.amazon/B0iTMPIbM" cover="" tropes="small town, opposites attract, age gap" ku="yes" series="Part of Your World, book 1 of 3" asin="B09BN2WNPP"}}
 City ER doctor Alexis falls for Daniel, a younger carpenter whose tight-knit small town feels nothing like her world. Funny, warm and a little heartbreaking, in the best way. Square: small town.
 
 ## Row two: close quarters and slow burns
 
-{{book title="The Flatshare" author="Beth O'Leary" link="https://www.amazon.com/dp/B07KF75BSQ?tag=creativedi03c-20" cover="" tropes="forced proximity, roommates, notes" asin="B07KF75BSQ"}}
+{{book title="The Flatshare" author="Beth O'Leary" link="https://link.amazon/B0amkHvG9" cover="" tropes="forced proximity, roommates, notes" asin="B07KF75BSQ"}}
 Tiffy and Leon share a one-bedroom flat, and even a bed, on opposite schedules, but they have never met. Their friendship grows one sticky note at a time. Square: forced proximity.
 
-{{book title="People We Meet on Vacation" author="Emily Henry" link="https://www.amazon.com/dp/B08FZNYQJC?tag=creativedi03c-20" cover="" tropes="friends to lovers, summer trips, dual timeline" asin="B08FZNYQJC"}}
+{{book title="People We Meet on Vacation" author="Emily Henry" link="https://link.amazon/B0fQa7uTH" cover="" tropes="friends to lovers, summer trips, dual timeline" asin="B08FZNYQJC"}}
 Poppy and Alex have nothing in common, yet they have taken a summer trip together for years. After two years apart, she talks him into one last trip. Square: friends to lovers.
 
-{{book title="The Unhoneymooners" author="Christina Lauren" link="https://www.amazon.com/dp/B07MGS7HF1?tag=creativedi03c-20" cover="" tropes="only one bed, enemies to lovers, Hawaii" ku="yes" asin="B07MGS7HF1"}}
+{{book title="The Unhoneymooners" author="Christina Lauren" link="https://link.amazon/B0ayvGaTN" cover="" tropes="only one bed, enemies to lovers, Hawaii" ku="yes" asin="B07MGS7HF1"}}
 Two sworn enemies end up taking someone else's honeymoon trip to Hawaii together, and pretending to be newlyweds. One suite, one bed and a lot of bickering. Square: only one bed.
 
 {{book title="Twisted Love" author="Ana Huang" link="https://www.amazon.com/dp/B08Y6DCS1Y?tag=creativedi03c-20" cover="" tropes="brother's best friend, grumpy sunshine, dark romance" series="Twisted, book 1 of 4" heat="Spicy" asin="B08Y6DCS1Y"}}
