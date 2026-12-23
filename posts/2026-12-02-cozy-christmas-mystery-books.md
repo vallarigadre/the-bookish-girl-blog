@@ -24,7 +24,7 @@ A cozy Christmas mystery is the perfect middle ground. You get twinkly lights, s
 
 I have split this list into three moods: sweet small-town whodunits, Golden Age classics, and clever modern puzzles. I have kept every description spoiler-free, so you can go in knowing only the setup.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and borrow the books on this list that are marked Kindle Unlimited. Amazon now calls it Kindle+, so look for that badge or the Read for Free button, and check each book page before you buy, because titles move in and out of the program.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and borrow the books on this list that are marked Kindle Unlimited. Amazon now calls it Kindle+, so look for that badge or the Read for Free button, and check each book page before you buy, because titles move in and out of the program.
 
 ## Sweet small-town Christmas whodunits
 
@@ -79,6 +79,6 @@ Ernest Cunningham, a crime writer who promises to play fair with his readers, fi
 
 If you want something light and cheerful, start with Christmas Corpse or Rest Ye Murdered Gentlemen. If you love classic puzzles, Hercule Poirot's Christmas and Mystery in White are made for a snowy weekend. If you want a modern book that will make you feel clever, pick up The Christmas Murder Game.
 
-**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** to borrow Christmas Corpse, The Murder Before Christmas, Sleigh Bells and Slaughter and Hercule Poirot's Christmas for free.
+**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** to borrow Christmas Corpse, The Murder Before Christmas, Sleigh Bells and Slaughter and Hercule Poirot's Christmas for free.
 
 Want a little romance with your holiday reading too? My list of [cozy Christmas romance books to read this December](/posts/cozy-christmas-romance-books/) pairs perfectly with this one. And on Sunday, I am heading somewhere much warmer with a list of romantasy books with dragons.

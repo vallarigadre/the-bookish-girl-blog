@@ -21,7 +21,7 @@ There is a reason the snowed in trope never gets old. The roads close, the power
 
 It is forced proximity at its coziest, and it is exactly what I want to read when it is dark at five o'clock and cold outside. These are 11 snowed in romance books, from full-length cabin romances to short holiday novellas you can finish in one evening. There are rivals, childhood friends, a brother's best friend and a couple of complete strangers.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and borrow the books marked Kindle Unlimited below. Amazon now calls it Kindle+, so look for that badge or the Read for Free button, and check the book page before you buy, because titles move in and out of the program.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and borrow the books marked Kindle Unlimited below. Amazon now calls it Kindle+, so look for that badge or the Read for Free button, and check the book page before you buy, because titles move in and out of the program.
 
 ## Stuck in a cabin with the wrong person
 
@@ -83,6 +83,6 @@ After a very public scene and a video the whole office won't stop sharing, Elle 
 
 If you want a full-length cabin romance with lots of heat, start with The Two Week Roommate. If you have one evening and a mug of cocoa, pick One Bed for Christmas or Booked for Christmas. For a sweeter, more emotional story, go with Eight Perfect Hours. And if you love a little danger with your romance, Frigid is the one.
 
-**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** to borrow The Two Week Roommate, Happy Trail, Snowed In & Set Up and Merrily Mine for free this winter.
+**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** to borrow The Two Week Roommate, Happy Trail, Snowed In & Set Up and Merrily Mine for free this winter.
 
 Want more holiday reads? My list of [cozy Christmas romance books to read this December](/posts/cozy-christmas-romance-books/) is full of small towns and mistletoe. And on Wednesday, I am switching genres with thriller books on Kindle Unlimited you can't put down.

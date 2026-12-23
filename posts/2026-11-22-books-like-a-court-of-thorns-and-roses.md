@@ -22,7 +22,7 @@ There is a very specific kind of heartbreak that comes with finishing the A Cour
 
 I have read my way through a lot of fae courts trying to get that feeling back. These are the books that came closest. Some start like ACOTAR, with a cursed prince and a girl who should not be in his world. Some are darker, with a love interest who is morally grey from the first page. A few are young adult and lighter on spice, and I have marked those so nobody is surprised.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and keep the next romantasy on your Kindle for when the craving hits. Kindle Unlimited is now called Kindle+, and it includes a huge romance library plus audiobooks on many titles. Check each book page for the Read for Free button, since titles move in and out of the program.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and keep the next romantasy on your Kindle for when the craving hits. Kindle Unlimited is now called Kindle+, and it includes a huge romance library plus audiobooks on many titles. Check each book page for the Read for Free button, since titles move in and out of the program.
 
 ## If you loved the cursed prince beginning
 
@@ -88,6 +88,6 @@ So when you are looking for your next read, look for a heroine who is underestim
 
 Romantasy series are long, and buying every book adds up fast. If you read a few books a month, Kindle Unlimited (now Kindle+) can help a lot. Borrow up to 20 titles at a time, read them on your Kindle or the free Kindle app, and return them when you are done. Always check each book page, because what is included changes.
 
-**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)**, then pick your next fae court.
+**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)**, then pick your next fae court.
 
 If dragons are more your thing, my list of [romantasy books like Fourth Wing](/posts/romantasy-books-like-fourth-wing/) has riders, war colleges and brutal trials, and the next list lands on Wednesday.

@@ -22,7 +22,7 @@ Some nights I want a slow burn that takes 300 pages to deliver one kiss. Other n
 
 Every book here is a spicy romance you can borrow on Kindle Unlimited, which is exactly why my Kindle is full of them. When a book is free to try, you can take a chance on a new trope or a new author without feeling guilty if it isn't for you. I grouped them by mood, starting with fun and steamy, then moving into darker territory, so you can pick your heat and your vibe. A quick note: the darker books near the end come with content warnings, so check the author's notes before you dive in.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and read every book on this list for free. Amazon renamed Kindle Unlimited to Kindle+ in October 2026, so look for the Kindle+ badge or the Read for Free button on each book page. Books move in and out of the program, so always check before you buy.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and read every book on this list for free. Amazon renamed Kindle Unlimited to Kindle+ in October 2026, so look for the Kindle+ badge or the Read for Free button on each book page. Books move in and out of the program, so always check before you buy.
 
 ## Steamy and swoony
 
@@ -81,6 +81,6 @@ Georgie is abducted by aliens and ends up stranded on a frozen planet, where she
 
 When I am hunting for my next steamy read, I search Amazon for the trope I am craving, then filter by the Kindle+ eligible box on the left side of the results. Book descriptions often mention whether a story is open door or dark, and many authors put content warnings at the front of the book or on their websites. If a book starts a long series, I always borrow book one first and see if I click with the author's voice before I commit.
 
-**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and borrow up to 20 books at a time, so you can stack this whole list on your Kindle at once.
+**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and borrow up to 20 books at a time, so you can stack this whole list on your Kindle at once.
 
 Want more steamy picks with a specific trope? My list of [enemies to lovers romance books on Kindle Unlimited](/posts/enemies-to-lovers-romance-books-kindle-unlimited/) is full of rivals who cannot keep their hands off each other. And on Wednesday, I am switching genres for a cozy Christmas mystery list, perfect for snowy nights when you want a puzzle with your hot cocoa.

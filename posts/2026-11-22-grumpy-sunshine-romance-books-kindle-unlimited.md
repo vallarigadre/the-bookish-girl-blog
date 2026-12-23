@@ -21,7 +21,7 @@ Some people want a love story full of fireworks. I want a man who grunts one-wor
 
 This list is mostly contemporary and heavy on the good stuff: single dads, hockey players, a protective contractor, a rancher with impossible standards and a recluse who runs a bookstore. Every one of them meets a woman (or in one case, a man) who refuses to be scared off by a scowl.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and borrow the KU picks below. Amazon renamed Kindle Unlimited to Kindle+ in October 2026, so look for the Kindle+ badge or the Read for Free button on each book page. Books move in and out of the program, so check before you buy.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and borrow the KU picks below. Amazon renamed Kindle Unlimited to Kindle+ in October 2026, so look for the Kindle+ badge or the Read for Free button on each book page. Books move in and out of the program, so check before you buy.
 
 ## Single dads who forgot how to smile
 
@@ -84,7 +84,7 @@ It is also a lovely reminder that the sunshine character is not naive. Staying w
 
 If you read a few romances a month, Kindle Unlimited (now Kindle+) usually pays for itself. Borrow a book, read it on your Kindle or the free Kindle app, and return it when you are done. Check each book page for the Kindle+ badge or the Read for Free button, since titles move in and out of the program.
 
-**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and start with Grumpily Ever After.
+**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and start with Grumpily Ever After.
 
 Want something with more bite? My list of [enemies-to-lovers romance books on Kindle Unlimited](/posts/enemies-to-lovers-romance-books-kindle-unlimited/) is full of rivals who fight first and fall later, and the next list lands on Wednesday.
 

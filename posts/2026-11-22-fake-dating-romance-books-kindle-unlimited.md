@@ -21,7 +21,7 @@ Fake dating is the trope that lets two people say everything they feel while pre
 
 This list is all about the arrangement: fake boyfriends for jealous exes, fake fiancées for business deals, a goalie who ends up "engaged" to stop a meddling mom and two coworkers who swap holiday dates. Most of these are from authors who publish straight into Kindle Unlimited, so you can binge the whole stack without buying a thing.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and read the KU picks below for free. Amazon renamed Kindle Unlimited to Kindle+ in October 2026, so look for the Kindle+ badge or the Read for Free button on each book page. Books move in and out of the program, so always check before you buy.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and read the KU picks below for free. Amazon renamed Kindle Unlimited to Kindle+ in October 2026, so look for the Kindle+ badge or the Read for Free button on each book page. Books move in and out of the program, so always check before you buy.
 
 ## Athletes who need a pretend girlfriend
 
@@ -94,7 +94,7 @@ It also builds in the sweetest kind of tension. Every fake dating book has a mom
 
 If you read more than a couple of books a month, Kindle Unlimited (now Kindle+) usually pays for itself quickly. Borrow a book, read it on your Kindle or the free Kindle app, and return it when you are done. Check each page for the Kindle+ badge or the Read for Free button, since titles do move in and out of the program.
 
-**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)**, then grab Blind Side first.
+**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)**, then grab Blind Side first.
 
 Love a grump who melts for one person? My list of [grumpy sunshine romance books on Kindle Unlimited](/posts/grumpy-sunshine-romance-books-kindle-unlimited/) pairs perfectly with this one, and the next list lands on Wednesday.
 

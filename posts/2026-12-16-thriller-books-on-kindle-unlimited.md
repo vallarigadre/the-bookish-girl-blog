@@ -24,7 +24,7 @@ These are thrillers that grab you on page one and refuse to let go. Short chapte
 
 Every book here was on Kindle Unlimited when I wrote this post, and every description is spoiler-free, so you go in knowing only the setup.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and borrow every book on this list for free. Amazon now calls it Kindle+, so look for that badge or the Read for Free button, and check each book page before you buy, because titles move in and out of the program.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and borrow every book on this list for free. Amazon now calls it Kindle+, so look for that badge or the Read for Free button, and check each book page before you buy, because titles move in and out of the program.
 
 ## Addictive psychological thrillers
 
@@ -78,6 +78,6 @@ A mother has hidden herself away from the world since her son was convicted of a
 
 If you want something short and addictive, start with The Housemaid or The Intruder. If you love a twist you will want to talk about, go for Rock Paper Scissors. If you want weeks of reading, Stillhouse Lake and My Sister's Grave are the start of whole series. And if you want tension without anything too graphic, The Moonlight Child is a lovely middle ground.
 
-**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and borrow every book on this list for free this winter.
+**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and borrow every book on this list for free this winter.
 
 Looking for something a little cozier? My list of [cozy Christmas mystery books](/posts/cozy-christmas-mystery-books/) is full of snowy whodunits that are more cocoa than chills. And on Sunday, I am sharing a 2027 romance reading challenge, with a free trope bingo card and a book for every square.

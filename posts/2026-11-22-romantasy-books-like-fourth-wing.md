@@ -22,7 +22,7 @@ Finishing Fourth Wing feels a little like being thrown off a parapet yourself. Y
 
 I grouped them by what you are probably missing most: the dragons, the war college, the deadly trials or the enemies who become something else entirely. A few are young adult and lighter on spice, and I have marked them so nobody is surprised. Where a series is finished, I say so, because nobody needs another cliffhanger to wait on.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** if you have not read the Empyrean books yet: Amazon's own roundup of Kindle+ reads (Kindle Unlimited was renamed Kindle+ in October 2026) lists Rebecca Yarros's series. Check each book page for the Kindle+ badge or the Read for Free button, since titles move in and out of the program.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** if you have not read the Empyrean books yet: Amazon's own roundup of Kindle+ reads (Kindle Unlimited was renamed Kindle+ in October 2026) lists Rebecca Yarros's series. Check each book page for the Kindle+ badge or the Read for Free button, since titles move in and out of the program.
 
 ## For when you miss the dragons
 
@@ -94,6 +94,6 @@ So when you are hunting for your next read, look for three things: a setting tha
 
 If you read a few books a month, Kindle Unlimited (now Kindle+) can save you a lot, especially on indie romantasy and big series. Borrow a book, read it on your Kindle or the free Kindle app, and return it when you are done. Always check each page for the Kindle+ badge or the Read for Free button.
 
-**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)**, then pick your next dragon.
+**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)**, then pick your next dragon.
 
 Loved the fake courtship in Heartless Hunter? My list of [fake dating romance books on Kindle Unlimited](/posts/fake-dating-romance-books-kindle-unlimited/) is full of pretend relationships that turn very real, and the next list lands on Wednesday.

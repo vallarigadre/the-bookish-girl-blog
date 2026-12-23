@@ -24,7 +24,7 @@ The card is free and printable. **[Scroll down to the signup box](#letter-h)** a
 
 To make it easy, I picked one book for every square below, in the same order as the card. Plenty of them are on Kindle Unlimited, so you can fill a good chunk of the card without buying a single book.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and start borrowing. Amazon now calls it Kindle+, so look for that badge or the Read for Free button, and check each book page before you buy, because titles move in and out of the program.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and start borrowing. Amazon now calls it Kindle+, so look for that badge or the Read for Free button, and check each book page before you buy, because titles move in and out of the program.
 
 ## Row one: the big five tropes
 
@@ -120,6 +120,6 @@ Get your free card from the signup box, print it and keep it somewhere you will 
 
 One book can only count for one square, so if a book has three tropes, pick the one you need most. Mix in a few from your own TBR, too: the list above is just a starting point, and you can find a full list for many of the squares on the [romance tropes](/tropes/) page.
 
-**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and borrow the Kindle Unlimited picks above to fill your first row this week.
+**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and borrow the Kindle Unlimited picks above to fill your first row this week.
 
 On Wednesday, I am sharing completed romance series to binge over the holidays, so you can lose a whole week to one world.

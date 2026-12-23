@@ -23,7 +23,7 @@ The good news is that dragon romantasy has exploded. There are dragon rider acad
 
 I have split them by the kind of dragon story you want, so you can jump straight to your favorite flavor.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and borrow every book marked Kindle Unlimited below. Amazon now calls it Kindle+, so look for that badge or the Read for Free button, and always check the book page before you buy, because titles move in and out of the program.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and borrow every book marked Kindle Unlimited below. Amazon now calls it Kindle+, so look for that badge or the Read for Free button, and always check the book page before you buy, because titles move in and out of the program.
 
 ## Dragon rider academies
 
@@ -75,6 +75,6 @@ Using ancient secrets, Galina and Sera's mother grafted gods into their bones, t
 
 If you want the full academy experience, go for Kingdom of Shadows and Wings or Flameborne: Chosen. If you want the dragon to be the hero, start with Dragon Bound or Dragonfall. And if you want to disappear into a giant world for a week, pick up The Priory of the Orange Tree.
 
-**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** to borrow Fourth Wing, Kingdom of Shadows and Wings, Flameborne: Chosen, Wings of Silver and Lilac, Dragon Marked and A Shadow in the Ember for free.
+**[Start your free Kindle Unlimited trial](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** to borrow Fourth Wing, Kingdom of Shadows and Wings, Flameborne: Chosen, Wings of Silver and Lilac, Dragon Marked and A Shadow in the Ember for free.
 
 Still craving more? My list of [romantasy books like Fourth Wing](/posts/romantasy-books-like-fourth-wing/) has even more dragons, deadly trials and enemies to lovers. And on Wednesday, I am trading fire for tea with a gentle list of books like Days at the Morisaki Bookshop.

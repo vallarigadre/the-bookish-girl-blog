@@ -22,7 +22,7 @@ December is the one month of the year when my reading gets completely predictabl
 
 This list is my cozy Christmas stack. Some of these are steamy, some are sweet and silly, and a few are pure comfort reads you can finish in a single snowy afternoon. I grouped the Kindle Unlimited picks together first, so you can start borrowing tonight, then added the holiday favorites I think are worth a spot on your list even if you have to buy them.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and read the KU picks below for free this December. Amazon renamed Kindle Unlimited to Kindle+ in October 2026, so look for the Kindle+ badge or the Read for Free button on each book page. Holiday titles move in and out of the program, so always check before you buy.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and read the KU picks below for free this December. Amazon renamed Kindle Unlimited to Kindle+ in October 2026, so look for the Kindle+ badge or the Read for Free button on each book page. Holiday titles move in and out of the program, so always check before you buy.
 
 ## Christmas romance books on Kindle Unlimited
 
@@ -87,7 +87,7 @@ I also love how many tropes fit inside a Christmas book. Fake dating at the fami
 
 If you read a few romances a month, Kindle Unlimited (now Kindle+) usually pays for itself, especially in December when you want a new holiday book every few days. Borrow a book, read it on your Kindle or the free Kindle app, and return it when you are done. Check each book page for the Kindle+ badge or the Read for Free button, since titles move in and out of the program.
 
-**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and start with The Christmas Fix.
+**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and start with The Christmas Fix.
 
 Love a grump who melts by the last chapter? My list of [grumpy sunshine romance books on Kindle Unlimited](/posts/grumpy-sunshine-romance-books-kindle-unlimited/) is full of them. On Sunday, I am turning the heat way up with spicy romance books on Kindle Unlimited.
 

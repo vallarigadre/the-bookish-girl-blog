@@ -22,7 +22,7 @@ There is a very specific joy in watching two people who would happily push each 
 
 This list leans contemporary: football and hockey rivals, academic nemeses, two bakeries on the same street and one small town that cannot keep its feuds to itself. There is one fae romantasy at the end for when you want your enemies with pointed ears.
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** and read the KU picks below without buying a single book. One note: Amazon renamed Kindle Unlimited to Kindle+ in October 2026, so on Amazon look for the Kindle+ badge or the Read for Free button. Books move in and out of the program, so always check the button before you buy.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** and read the KU picks below without buying a single book. One note: Amazon renamed Kindle Unlimited to Kindle+ in October 2026, so on Amazon look for the Kindle+ badge or the Read for Free button. Books move in and out of the program, so always check the button before you buy.
 
 ## Sports rivals who can't stand each other
 
@@ -85,7 +85,7 @@ It also gives you the best banter in romance. Two people who are equally stubbor
 
 If you read more than two or three books a month, Kindle Unlimited (now called Kindle+) usually pays for itself fast. Borrow a book, read it on your Kindle or the free Kindle app, and return it when you are done. Just check each book's page for the Kindle+ badge or the Read for Free button, since titles do move in and out of the program.
 
-**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)**, then grab Intercepted first.
+**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)**, then grab Intercepted first.
 
 Looking for a gift for the friend who lent you her favorite enemies to lovers book? My list of [25 gifts for romance readers that aren't books](/posts/gifts-for-romance-readers/) has you covered, and the next list lands on Wednesday.
 

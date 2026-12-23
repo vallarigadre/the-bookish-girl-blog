@@ -63,6 +63,6 @@ Here are all 25 ideas, starting with that one, grouped by the kind of reader she
 
 ## One more thing before you check out
 
-If she doesn't have Kindle Unlimited yet, she can [start a free trial here](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20) and test it out over the holidays. Or wrap up a [Kindle Unlimited gift membership](https://link.amazon/A0heZn4Tk) and let her read as many romances as she likes in the new year.
+If she doesn't have Kindle Unlimited yet, she can [start a free trial here](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20) and test it out over the holidays. Or wrap up a [Kindle Unlimited gift membership](https://link.amazon/A0heZn4Tk) and let her read as many romances as she likes in the new year.
 
 Want book ideas to go with your gift? On Wednesday I'm sharing cozy Christmas romance books to read this December.

@@ -21,7 +21,7 @@ If you read romance every day like I do, your Kindle is the most used thing you 
 
 Amazon refreshed the whole lineup this fall, and now there are more Kindles than ever, from the small basic Kindle to the big Kindle Scribe you can write on. I went through every model Amazon currently sells in the US and compared them the way a romance reader would: How does it feel at 1 am? Can it survive the tub? Will it show me those gorgeous illustrated covers?
 
-**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)** before you choose, because it works on every Kindle and on the free Kindle app. Kindle Unlimited is now called Kindle+, and I explain how it works at the end of this post.
+**[Try Kindle Unlimited free for 30 days](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)** before you choose, because it works on every Kindle and on the free Kindle app. Kindle Unlimited is now called Kindle+, and I explain how it works at the end of this post.
 
 ## The quick answer
 
@@ -118,6 +118,6 @@ Kindle Unlimited is Amazon's reading subscription, and in October 2026 it was re
 
 If you read more than a couple of books a month, the free trial is the easiest way to see if it pays off for you.
 
-**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=creativedi03c-20)**, then load up your new Kindle.
+**[Start your free Kindle Unlimited trial here](https://www.amazon.com/kindleunlimited?tag=thebookishgirl-20)**, then load up your new Kindle.
 
 Once your Kindle is ready, fill it with my list of [books like A Court of Thorns and Roses](/posts/books-like-a-court-of-thorns-and-roses/), and if you are shopping for someone else, my [gifts for romance readers](/posts/gifts-for-romance-readers/) guide has plenty of Kindle extras. The next list lands on Wednesday.
