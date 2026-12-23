@@ -71,7 +71,7 @@ A new bus driver and the children on her route are taken in broad daylight and h
 {{book title="What She Saw" author="Mary Burton" link="https://link.amazon/B04sx9ouH" cover="" tropes="cold case reporter, small mountain town, missing women" ku="yes" asin="B0DQCYYD94"}}
 Thirty years ago, four women vanished during a music festival in a small Virginia mountain town, and one of them was Sloane's mother. A man was convicted and the case was closed, but now Sloane, a cold case reporter, has come back to find out what really happened. It is a chilling suspense read with a touch of romance.
 
-{{book title="Night Calls" author="Joe Hart" link="https://link.amazon/B00xEsUma" cover="" tropes="mother's secrets, journalist, serial killer story" ku="yes"}}
+{{book title="Night Calls" asin="1662536992" author="Joe Hart" link="https://link.amazon/B00xEsUma" cover="" tropes="mother's secrets, journalist, serial killer story" ku="yes"}}
 A mother has hidden herself away from the world since her son was convicted of a string of murders and then disappeared. When an investigative journalist comes calling, she is forced to face the past she ran from. Reviewers have called it the author's best thriller yet, and it is part family drama, part mystery and fully haunting.
 
 ## How to pick your next thriller

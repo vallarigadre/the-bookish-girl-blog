@@ -47,7 +47,7 @@ Lottie has just been fired, and Huxley Cane needs a fiancée to close a business
 {{book title="Reluctantly Yours" author="Erin Hawkins" link="https://link.amazon/B0ca0CpdH" cover="" tropes="fake dating, enemies to lovers, workplace" ku="yes" series="Unexpectedly in Love, book 1" heat="Steamy" asin="B0B1KVSRCL"}}
 An editorial assistant sneaks into her boss's penthouse and gets caught by the boss's son. Instead of turning her in, he forces her into a fake relationship to help him land a business deal. Enemies plus fake dating is a combination I will never get tired of.
 
-{{book title="One Bossy Proposal" author="Nicole Snow" link="https://link.amazon/B00ZIRjm9" cover="/images/covers/one-bossy-proposal.jpg" tropes="fake engagement, boss and employee, enemies to lovers" ku="yes" series="Bossy Seattle Suits, book 1"}}
+{{book title="One Bossy Proposal" asin="B09X5KY97L" author="Nicole Snow" link="https://link.amazon/B00ZIRjm9" cover="/images/covers/one-bossy-proposal.jpg" tropes="fake engagement, boss and employee, enemies to lovers" ku="yes" series="Bossy Seattle Suits, book 1"}}
 A feud over the last cinnamon roll turns out to be with her cold new boss. Then he proposes a fake engagement to help market a wedding line, and suddenly she is wearing his ring. It is a slow burn with a sharp tongue, and the start of a whole series of bossy Seattle men.
 
 ## Small towns where everyone is watching

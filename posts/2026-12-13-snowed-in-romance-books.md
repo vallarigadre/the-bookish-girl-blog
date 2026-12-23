@@ -27,7 +27,7 @@ It is forced proximity at its coziest, and it is exactly what I want to read whe
 
 The classic setup: a blizzard, a remote cabin and two people who drive each other up the wall.
 
-{{book title="The Two Week Roommate" author="Roxie Noir" link="https://link.amazon/B0cFtgFLM" cover="" tropes="snowed in, childhood enemies, grumpy sunshine" ku="yes" series="Wildwood Society Romance, book 2 (standalone)" heat="Spicy"}}
+{{book title="The Two Week Roommate" asin="B0CGL4SPT5" author="Roxie Noir" link="https://link.amazon/B0cFtgFLM" cover="" tropes="snowed in, childhood enemies, grumpy sunshine" ku="yes" series="Wildwood Society Romance, book 2 (standalone)" heat="Spicy"}}
 A forest ranger rescues her in a blizzard, and now she is stuck in his remote cabin for two weeks. The catch? He is the boy who nearly ruined her life when they were kids. It is a funny, high-heat forced proximity romance, and it reads perfectly well on its own.
 
 {{book title="Happy Trail" author="Daisy Prescott" link="https://link.amazon/B02KpZTYT" cover="" tropes="trapped together, park ranger, opposites attract" ku="yes" series="Park Ranger, book 1" asin="B07VQ35G4V"}}
@@ -51,7 +51,7 @@ Novelist Sophie Hart can't stand Evan Wolfe, the book critic who loves tearing a
 {{book title="Christmas Inn Maine" author="Chelsea M. Cameron" link="https://link.amazon/B070f8awC" cover="" tropes="snowed in, coworker rivals, sapphic holiday romance" asin="B0832DXDPG"}}
 Colden just wants a quiet Christmas alone in a seaside cottage. Then the rental turns out not to exist, and she ends up snowed in at an inn owned by the family of her most-hated coworker. It is a sweet, low-stress sapphic holiday romance with a big, warm family at its center.
 
-{{book title="Just for the Holidays..." author="Adriana Herrera" link="https://link.amazon/B01HdCC4T" cover="" tropes="snowed in, second chance, fake relationship" series="Sambrano Studios, book 2"}}
+{{book title="Just for the Holidays..." asin="1335735240" author="Adriana Herrera" link="https://link.amazon/B01HdCC4T" cover="" tropes="snowed in, second chance, fake relationship" series="Sambrano Studios, book 2"}}
 A casting director and the actor she needs for her film are trying very hard to keep things professional. Then a snowstorm strands them together at Christmas. It mixes second chances, a fake relationship and Caribbean holiday traditions into one steamy, short read.
 
 {{book title="Snowed In & Set Up" author="Whitley Cox" link="https://link.amazon/B09W86mGV" cover="" tropes="snowed-in cabin, matchmaking, holiday romance" ku="yes" heat="Spicy" asin="B07DXM55D2"}}

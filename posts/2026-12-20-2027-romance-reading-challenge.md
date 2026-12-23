@@ -86,7 +86,7 @@ Lucy and Joshua are assistants to the two bosses of a publishing house, they sit
 {{book title="Get a Life, Chloe Brown" author="Talia Hibbert" link="https://link.amazon/B09nx1xQY" cover="" tropes="opposites attract, bucket list, chronic illness rep" series="The Brown Sisters, book 1 of 3 (complete)" asin="B07KWHP3CG"}}
 Chloe has a list for getting a life, and she asks her tattooed, motorbike-riding handyman neighbor to help her tick it off. Witty, tender and very romantic. Square: opposites attract.
 
-{{book title="Heartless" author="Elsie Silver" link="https://link.amazon/B032ZiR6O" cover="" tropes="single parent, nanny, small town cowboy" ku="yes" series="Chestnut Springs, book 2 of 5"}}
+{{book title="Heartless" asin="172829701X" author="Elsie Silver" link="https://link.amazon/B032ZiR6O" cover="" tropes="single parent, nanny, small town cowboy" ku="yes" series="Chestnut Springs, book 2 of 5"}}
 Willa takes a summer job as nanny for the grumpiest single dad in town, a rancher who does not want her around. His little boy adores her, and soon he does too. Square: single parent.
 
 {{book title="Spoiler Alert" author="Olivia Dade" link="https://link.amazon/B02WT3gEM" cover="" tropes="secret identity, fandom, celebrity" ku="yes" series="Spoiler Alert, book 1 of 3" asin="B083SN82NQ"}}
